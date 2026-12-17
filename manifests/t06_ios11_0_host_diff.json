@@ -1,0 +1,1227 @@
+{
+  "schema": "p2-t06-ios11-0-host-diff/v1",
+  "generated_utc": "2026-12-16T19:02:51Z",
+  "tool": "tools/t06_ios11_0_diff.py",
+  "tool_sha256": "a84a4c3105f52c6b23c58a3e69ac8e77ec608a0c00cde78e72b41179219f6727",
+  "inputs": {
+    "ios11_0_concat": "inputs/AppleD5500.concat.bin (iOS 11.0; not included)",
+    "ios11_0_concat_size": 447024,
+    "ios11_0_concat_sha256": "cc6578b0cc21591b695ef85197c12e0a594f45127478eaae95cf65e16d285fc4",
+    "ios11_0_concat_sha_matches_documented": true,
+    "ios11_4_1_functions_json": "inputs/ios11_functions.json (iOS 11.4.1; not included)",
+    "ios11_4_1_disasm": "inputs/ios11_kext_full.disasm.txt (iOS 11.4.1; not included)",
+    "p1_3_anchor_index": "inputs/anchor_index.json (not included)",
+    "ios11_0_extract_summary": {
+      "kext_load_addr": "0xfffffff005d93600",
+      "kext_cfbundleversion": "164.0.0",
+      "kext_concat_sha256": "cc6578b0cc21591b695ef85197c12e0a594f45127478eaae95cf65e16d285fc4",
+      "fw_id": "0x9c92d132",
+      "fw_size": 97944
+    },
+    "synthetic_image_workdir": "/tmp/kg0_m0_audit/t06_ios11_0.img",
+    "raw_binary_copied_into_p2": false
+  },
+  "method": {
+    "disassembly": "/usr/bin/objdump -d --macho --no-show-raw-insn on rebuilt /tmp synthetic image",
+    "function_recovery": "linear disassembly runs + bl/data-pointer strong starts + terminator boundary heuristic (no LC_FUNCTION_STARTS, no symtab)",
+    "matching": "normalized mnemonic sequence SequenceMatcher ratio + mnemonic bag cosine prefilters; threshold 0.45; matches below 0.75 labelled MATCH_INFERRED",
+    "limitations": [
+      "No import symbol names for iOS 11.0 (GOT values not resolved against an iOS 11.0 kernelcache symtab)",
+      "Function boundaries are heuristic; unmatched functions may be added functions or recovery artifacts",
+      "Structural similarity is not byte-identical or semantic equivalence proof",
+      "No device/firmware execution; T0.6 only confirms existence/difference at static level"
+    ]
+  },
+  "summary": {
+    "ios11_0_functions_recovered": 977,
+    "ios11_4_1_functions_reference": 784,
+    "heuristic_matched_pairs": 769,
+    "status_counts": {
+      "unchanged_heuristic": 468,
+      "added_or_unmatched": 208,
+      "modified_heuristic": 301,
+      "removed_or_unmatched": 15
+    },
+    "core_hevc_related_functions_11_0": 50,
+    "ios11_anchor_entries_checked": 39,
+    "ios11_anchors_mapped_to_11_0": 38,
+    "all_anchor_map_grade": "MATCH_HEURISTIC / MATCH_INFERRED only; not exact identity"
+  },
+  "ios11_0_core_hevc_functions": [
+    {
+      "ios11_0_start": "0xfffffff00680ca04",
+      "ios11_0_size": 1120,
+      "ios11_0_n_insns": 280,
+      "strings": [
+        "APPLED5500 start ::: m_forceVXDPowerOnAtBoot %d - InitForPM done - changePowerStateTo(0) done\n",
+        "APPLED5500 start ::: m_forceVXDPowerOnAtBoot %d - InitForPM done - changePowerStateToPriv(kAppleD5500MaxPowerState) done\n",
+        "AppleD5500: gart initialization failed \n",
+        "AppleD5500::start - Powering up\n",
+        "AppleD5500::start - PriorityQueue created\n",
+        "AppleD5500::start()  - new CPVDECCore, this = %x\n",
+        "AppleD5500::start() - Configuration MISMATCH!!! m_uiPipeCount %d, mpCore->GetNumPixelPipes() %d\n",
+        "AppleD5500::start() - ERROR - could not instantiate new CPVDECCore, powering off, this = %x\n",
+        "AppleD5500::start() - ioMapRegisters mapping device memory failed (1)",
+        "AppleD5500::start() - m_pRegisterBasePhysical_VDEC0_Integration=%llx, m_pRegisterBaseVirtual_VDEC0_Integration = %x"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006811784",
+      "ios11_0_size": 1080,
+      "ios11_0_n_insns": 270,
+      "strings": [
+        "AppleD5500::ProcessInterrupt() - ERROR - deviceUnLockSurface returned error",
+        "AppleD5500::ProcessInterrupt() - contextID %d, hwContextID %d framesToBeDropped %d - m_pInterruptHappened %d",
+        "AppleD5500::ProcessInterrupt() MSVDXISR_FLAG_HWPANIC i %d command %x",
+        "AppleD5500::ProcessInterrupt() command failure - contextID %d, hwContextID %d, framesToBeDropped %d",
+        "AppleD5500::ProcessInterrupt() command failure slice %d command %x contextID %d, hwContextID %d",
+        "AppleD5500::ProcessInterrupt() setting  VXD_DECODER_ERROR_SKIP_TO_KEYFRAME",
+        "ProcessHWResponse",
+        "deviceUnlockSurface"
+      ],
+      "ios11_4_1_start": "0xfffffff006796724",
+      "ios11_4_1_size": 1068,
+      "similarity": 0.7598,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068148d4",
+      "ios11_0_size": 2656,
+      "ios11_0_n_insns": 664,
+      "strings": [
+        "%s(): input buff size overflow",
+        "500PriorityQueue ERROR: m_queue[%d & %d]. priority not 0\n",
+        "AppleD5500UserClient::DecodeFrame (HEVC case) --  frameNumber %d submitError %d\n",
+        "AppleD5500UserClient::DecodeFrame --  frameNumber %d error %d\n",
+        "AppleD5500UserClient::DecodeFrame --  frameNumber %d m_scalingError %d",
+        "AppleD5500UserClient::DecodeFrame --  frameNumber %d submitError %d\n",
+        "AppleD5500UserClient::DecodeFrame unsupported drm codec type ",
+        "AppleD5500UserClient::DecodeFrame: ERROR - pCommandBuffer->sMemInfo %x pCommandBuffer->sMemInfo.pKernelMemInfo %x\n",
+        "AppleD5500UserClient::DecodeFrameFig -- bad byte offset %d",
+        "AppleD5500UserClient::DecodeFrameFig -- bad dataLength %d"
+      ],
+      "ios11_4_1_start": "0xfffffff006799850",
+      "ios11_4_1_size": 3488,
+      "similarity": 0.8438,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068161bc",
+      "ios11_0_size": 636,
+      "ios11_0_n_insns": 159,
+      "strings": [
+        "CHEVCDecoder error creating context ",
+        "CHEVCDecoder error creating ppRenderSurfaceList",
+        "VACreateDecodeDeviceHEVC error VACommandBufferInit returned error %d"
+      ],
+      "ios11_4_1_start": "0xfffffff00679b12c",
+      "ios11_4_1_size": 600,
+      "similarity": 0.9126,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068179fc",
+      "ios11_0_size": 16,
+      "ios11_0_n_insns": 4,
+      "strings": [
+        "Too many slices! %d"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006817b48",
+      "ios11_0_size": 2232,
+      "ios11_0_n_insns": 558,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp",
+        "DecodePicture - DecodeGetRenderTarget() failed \n",
+        "HevcDecodePictureErr CHEVCDecoder::DecodePicture(uint32_t)",
+        "bad PPS index %d",
+        "bad SPS index %d",
+        "first_slice_segment_in_pic_flag of first slice header != 1"
+      ],
+      "ios11_4_1_start": "0xfffffff00679ca78",
+      "ios11_4_1_size": 2596,
+      "similarity": 0.8583,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818400",
+      "ios11_0_size": 124,
+      "ios11_0_n_insns": 31,
+      "strings": [
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp",
+        "Index Out of Bounds [uiSurfaceIndex %d, (DPB_MAX_BUF + MAX_BACK_BUFFERS) %d]. File: %s Line: %d"
+      ],
+      "ios11_4_1_start": "0xfffffff00679d49c",
+      "ios11_4_1_size": 124,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00681847c",
+      "ios11_0_size": 156,
+      "ios11_0_n_insns": 39,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff00679d518",
+      "ios11_4_1_size": 156,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818664",
+      "ios11_0_size": 256,
+      "ios11_0_n_insns": 64,
+      "strings": [
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp",
+        "CHEVCDecoder::HoldSurface() - Could not find unused surface in DPB",
+        "Index Out of Bounds [index %d, muiNumSurfaces %d]. File: %s Line: %d"
+      ],
+      "ios11_4_1_start": "0xfffffff00679d700",
+      "ios11_4_1_size": 256,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818764",
+      "ios11_0_size": 228,
+      "ios11_0_n_insns": 57,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff00679d800",
+      "ios11_4_1_size": 228,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818b14",
+      "ios11_0_size": 412,
+      "ios11_0_n_insns": 103,
+      "strings": [
+        "CHEVCDecoder::VAGetParams kVAGetSequenceParams with no active SPS"
+      ],
+      "ios11_4_1_start": "0xfffffff00679dbb0",
+      "ios11_4_1_size": 412,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818cf4",
+      "ios11_0_size": 20,
+      "ios11_0_n_insns": 5,
+      "strings": [
+        "CHEVCDecoder::VASetParams with unsupported tag"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006818e9c",
+      "ios11_0_size": 504,
+      "ios11_0_n_insns": 126,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/CHEVCDecoder.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff00679df18",
+      "ios11_4_1_size": 504,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006819728",
+      "ios11_0_size": 72,
+      "ios11_0_n_insns": 18,
+      "strings": [
+        "CHEVCDecoder::VAGetIOSurfaceIDForBufferIndex couldn't resolve index\n"
+      ],
+      "ios11_4_1_start": "0xfffffff00679e7a4",
+      "ios11_4_1_size": 72,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00681d18c",
+      "ios11_0_size": 140,
+      "ios11_0_n_insns": 35,
+      "strings": [
+        "Bad PPS\n",
+        "Bad SPS\n",
+        "Bad slice header\n",
+        "zero nal_ref_idc with IDR!"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff00681e95c",
+      "ios11_0_size": 1620,
+      "ios11_0_n_insns": 405,
+      "strings": [
+        "AVC_rbsp::parsePPS p_pps->num_slice_groups_minus1 > 0 not supported"
+      ],
+      "ios11_4_1_start": "0xfffffff0067a39a4",
+      "ios11_4_1_size": 1608,
+      "similarity": 0.9888,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006821338",
+      "ios11_0_size": 1068,
+      "ios11_0_n_insns": 267,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/h264_host.cpp",
+        "AddrGetIndexForNewPic() failed",
+        "CH264Decoder::DecodePictureInternal - vaEndFrame returned error %d",
+        "CH264Decoder::DecodePictureInternal H264FW_NalPushAllSlice error",
+        "CH264Decoder::DecodePictureInternal H264FW_NalPushSliceData error",
+        "h264_host.cpp :: DecodePictureInternal() :: bad dpb index\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067a6350",
+      "ios11_4_1_size": 1040,
+      "similarity": 0.8653,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006821764",
+      "ios11_0_size": 380,
+      "ios11_0_n_insns": 95,
+      "strings": [
+        "CH264Decoder::DecodePicture GetNumSlices returned 0",
+        "CH264Decoder::DecodePicture headers corrupted"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068218e0",
+      "ios11_0_size": 444,
+      "ios11_0_n_insns": 111,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/h264_host.cpp",
+        "DecodePicture error DecodePictureInternal ",
+        "DecodePicture error HostStorePicture ",
+        "Not an IDR frame skipping to the next IDR"
+      ],
+      "ios11_4_1_start": "0xfffffff0067a6760",
+      "ios11_4_1_size": 824,
+      "similarity": 0.7003,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006821bcc",
+      "ios11_0_size": 200,
+      "ios11_0_n_insns": 50,
+      "strings": [
+        "CH264Decoder::HOST_H264DecodeFrame error DecodePicture  frameNumber %d m_curCVPixelBufferIndex %d\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067a6b84",
+      "ios11_4_1_size": 256,
+      "similarity": 0.7193,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006827aac",
+      "ios11_0_size": 5240,
+      "ios11_0_n_insns": 1310,
+      "strings": [
+        "%s out of range SPS id",
+        "Unsupported sps->pic_width_in_luma_samples:%d or sps->pic_height_in_luma_samples:%d\n",
+        "int32_t HEVC_RBSP::parseSPS(hevc_sequence_parameter_set_t *)",
+        "sps->num_long_term_ref_pics_sps > 32, is %d",
+        "sps_max_sub_layers_minus1 > 6, is %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067ac9b0",
+      "ios11_4_1_size": 5740,
+      "similarity": 0.9086,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00682982c",
+      "ios11_0_size": 2228,
+      "ios11_0_n_insns": 557,
+      "strings": [
+        "[pred] rps->NumDeltaPocs >= HEVC_MAX_DPB, is %d",
+        "[pred] rps->NumNegativePics >= HEVC_MAX_DPB, is %d",
+        "[pred] rps->NumPositivePics >= HEVC_MAX_DPB, is %d",
+        "rps->NumNegativePics >= HEVC_MAX_DPB, is %d",
+        "rps->NumPositivePics >= HEVC_MAX_DPB, is %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067ae764",
+      "ios11_4_1_size": 2176,
+      "similarity": 0.9428,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00682ab60",
+      "ios11_0_size": 3676,
+      "ios11_0_n_insns": 919,
+      "strings": [
+        "%s out of range PPS id %d",
+        "%s out of range SPS id %d",
+        "int32_t HEVC_RBSP::parsePPS(hevc_picture_parameter_set_t *)",
+        "pps->num_ref_idx_l0_default_active_minus1 > HEVC_MAX_REF_INDEX_FOR_RPL, is %d",
+        "pps->num_ref_idx_l1_default_active_minus1 > HEVC_MAX_REF_INDEX_FOR_RPL, is %d",
+        "value out of range: num_tile_columns_minus1 %d num_tile_rows_minus1 %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067afa64",
+      "ios11_4_1_size": 3644,
+      "similarity": 0.9738,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00682c8ec",
+      "ios11_0_size": 5004,
+      "ios11_0_n_insns": 1251,
+      "strings": [
+        "PPS doesn't exist for slice header parsing",
+        "SPS doesn't exist for slice header parsing",
+        "illegal slice type %d",
+        "lt_idx_sps > HEVC_MAX_SPS_LT_REF_PICS, is %d",
+        "slice->CurrRpsIdx > HEVC_MAX_SPS_ST_REF_PICS, is %d",
+        "slice->num_long_term_pics out of range; is %d, limit %d, ",
+        "slice->num_long_term_sps out of range; is %d, limit %d, ",
+        "slice->num_ref_idx_l0_active_minus1 > HEVC_MAX_REF_INDEX_FOR_RPL, is %d",
+        "slice->num_ref_idx_l1_active_minus1 > HEVC_MAX_REF_INDEX_FOR_RPL, is %d",
+        "slice->slice_pic_parameter_set_id > HEVC_MAX_PPS_SET, is %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b17d0",
+      "ios11_4_1_size": 4912,
+      "similarity": 0.9576,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00682f5a0",
+      "ios11_0_size": 752,
+      "ios11_0_n_insns": 188,
+      "strings": [
+        "sei->num_entries_in_sop_minus1 >= HEVC_MAX_NUM_PICS_IN_SOP, is %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b4420",
+      "ios11_4_1_size": 752,
+      "similarity": 0.9787,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00682f98c",
+      "ios11_0_size": 452,
+      "ios11_0_n_insns": 113,
+      "strings": [
+        "sei->num_sps_ids_minus1 > HEVC_MAX_SPS_SET, is %d"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b4814",
+      "ios11_4_1_size": 452,
+      "similarity": 0.9823,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006830b30",
+      "ios11_0_size": 464,
+      "ios11_0_n_insns": 116,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/slice.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b5938",
+      "ios11_4_1_size": 464,
+      "similarity": 0.9828,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006831328",
+      "ios11_0_size": 436,
+      "ios11_0_n_insns": 109,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/slice.cpp"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006831540",
+      "ios11_0_size": 420,
+      "ios11_0_n_insns": 105,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/slice.cpp"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068316e4",
+      "ios11_0_size": 420,
+      "ios11_0_n_insns": 105,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/slice.cpp"
+      ],
+      "ios11_4_1_start": null,
+      "match_grade": "UNMATCHED_INFERRED"
+    },
+    {
+      "ios11_0_start": "0xfffffff006831a88",
+      "ios11_0_size": 1264,
+      "ios11_0_n_insns": 316,
+      "strings": [
+        "CHEVCDecoder::VACommandBufferInit -  allocate mpsAuxLineBuffer failed\n",
+        "CHEVCDecoder::VACommandBufferInit -  allocate mpsIntraBufferMemInfo failed\n",
+        "CHEVCDecoder::VACommandBufferInit -  allocate mpsStreamStateBuffer FAILED\n",
+        "CHEVCDecoder::VACommandBufferInit -  allocate pStoredFrameParams[%d] failed\n",
+        "CHEVCDecoder::VACommandBufferInit -  allocate render buffer failed %d \n",
+        "CHEVCDecoder::VACommandBufferInit - allocate command buffers FAILED",
+        "CHEVCDecoder::VACommandBufferInit - allocate render buffers FAILED",
+        "CHEVCDecoder::VACommandBufferInit - allocate sliceParamStructBuffer FAILED",
+        "CHEVCDecoder::VACommandBufferInit allocate render buffer failed\n",
+        "CHEVCDecoder::VACommandBufferInit allocate sliceParamStructBuffer failed\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b686c",
+      "ios11_4_1_size": 1256,
+      "similarity": 0.9651,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006831f80",
+      "ios11_0_size": 1036,
+      "ios11_0_n_insns": 259,
+      "strings": [
+        "CHEVCDecoder::VACommandBufferDestroy - deallocate mpsGencDataBufferMemInfo failed %d \n",
+        "CHEVCDecoder::VACommandBufferDestroy - deallocate render buffer failed %d \n",
+        "CHEVCDecoder::VACommandBufferDestroy - deallocate sliceParamStructBuffer failed %d \n",
+        "CHEVCDecoder::VACommandBufferDestroy - error deallocating in loop reference \n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b6d5c",
+      "ios11_4_1_size": 1036,
+      "similarity": 0.9961,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff00683238c",
+      "ios11_0_size": 384,
+      "ios11_0_n_insns": 96,
+      "strings": [
+        "CHEVCDecoder::DeallocatePictureMemory - error deallocating mpsAboveParamBufferMemInfo\n",
+        "CHEVCDecoder::DeallocatePictureMemory - error deallocating mpsFragmentPointerTableBufferMemInfo\n",
+        "CHEVCDecoder::DeallocatePictureMemory - error deallocating mpsSliceParamBufferMemInfo\n",
+        "CHEVCDecoder::DeallocatePictureMemory - error deallocating mpsTemporalMVBufferMemInfo\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b7168",
+      "ios11_4_1_size": 384,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006832570",
+      "ios11_0_size": 672,
+      "ios11_0_n_insns": 168,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b7348",
+      "ios11_4_1_size": 676,
+      "similarity": 0.8843,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006832dfc",
+      "ios11_0_size": 3380,
+      "ios11_0_n_insns": 845,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp",
+        "svec_cpicptr [] index out of range"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b7bec",
+      "ios11_4_1_size": 3640,
+      "similarity": 0.8672,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006833c38",
+      "ios11_0_size": 6780,
+      "ios11_0_n_insns": 1695,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067b8b2c",
+      "ios11_4_1_size": 6788,
+      "similarity": 0.9487,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068356b4",
+      "ios11_0_size": 1580,
+      "ios11_0_n_insns": 395,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067ba5b0",
+      "ios11_4_1_size": 1592,
+      "similarity": 0.9508,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006835db8",
+      "ios11_0_size": 768,
+      "ios11_0_n_insns": 192,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bacc0",
+      "ios11_4_1_size": 768,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068360b8",
+      "ios11_0_size": 5672,
+      "ios11_0_n_insns": 1418,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp",
+        "BuildSliceParameterStructure - DecodeGetRenderTarget() failed \n",
+        "WARNING: Collocated frame is not valid!\n",
+        "WARNING: Collocated frame is set to current frame!\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bafc0",
+      "ios11_4_1_size": 5680,
+      "similarity": 0.9429,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068377f8",
+      "ios11_0_size": 2772,
+      "ios11_0_n_insns": 693,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp",
+        "DecodeGetRenderTargetRef RETURNED ERROR\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bc700",
+      "ios11_4_1_size": 2776,
+      "similarity": 0.9748,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068382cc",
+      "ios11_0_size": 548,
+      "ios11_0_n_insns": 137,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bd1d8",
+      "ios11_4_1_size": 548,
+      "similarity": 0.9635,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006838520",
+      "ios11_0_size": 776,
+      "ios11_0_n_insns": 194,
+      "strings": [
+        "CHEVCDecoder::AllocatePictureMemory error mpsAboveParamBufferMemInfo\n ",
+        "CHEVCDecoder::AllocatePictureMemory error mpsFragmentPointerTableBufferMemInfo\n ",
+        "CHEVCDecoder::AllocatePictureMemory error mpsSliceParamBufferMemInfo\n ",
+        "CHEVCDecoder::AllocatePictureMemory error mpsTemporalMVBufferMemInfo size %d %d %d %d \n "
+      ],
+      "ios11_4_1_start": "0xfffffff0067bd42c",
+      "ios11_4_1_size": 776,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006838828",
+      "ios11_0_size": 320,
+      "ios11_0_n_insns": 80,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bd734",
+      "ios11_4_1_size": 320,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006838afc",
+      "ios11_0_size": 1576,
+      "ios11_0_n_insns": 394,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/hevc/hevcCmdBuf.cpp",
+        "CHEVCDecoder::DecodeDummyFrame -  allocate mpsDummyBitstreamDevMemResource failed\n",
+        "CHEVCDecoder::DecodeDummyFrame -  allocate mpsDummySliceStructDevMemResource failed\n",
+        "CHEVCDecoder::DecodeDummyFrame -  allocate mpsDummyStreamStateDevMemResource failed\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067bda08",
+      "ios11_4_1_size": 1576,
+      "similarity": 0.9949,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006841f74",
+      "ios11_0_size": 364,
+      "ios11_0_n_insns": 91,
+      "strings": [
+        "Tried to add already existing picture to the DPB",
+        "svec_cpicptr [] index out of range",
+        "svec_cpicptr::push_back on full svec %d",
+        "svec_cpicptr::set index out of range"
+      ],
+      "ios11_4_1_start": "0xfffffff0067c6f30",
+      "ios11_4_1_size": 364,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006842248",
+      "ios11_0_size": 248,
+      "ios11_0_n_insns": 62,
+      "strings": [
+        " ]\n",
+        "(%s%s %d %d)",
+        "DPB f(%d) [",
+        "svec_cpicptr [] index out of range"
+      ],
+      "ios11_4_1_start": "0xfffffff0067c7204",
+      "ios11_4_1_size": 248,
+      "similarity": 0.9839,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff0068434e8",
+      "ios11_0_size": 3724,
+      "ios11_0_n_insns": 931,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/h264CmdBuf.cpp",
+        "DecodeExecuteH264VLD -  error getting bitstream surface \n",
+        "DecodeExecuteH264VLD - DecodeGetRenderTarget() failed \n",
+        "DecodeExecuteH264VLD :: GetStoredMSVDXParamMemInfoFromPool returned error\n",
+        "Failed to initalise ctrl buffer",
+        "ProcessBitStream command buffer size exceeded",
+        "num_slice_groups_minus1 >= 1 not supported"
+      ],
+      "ios11_4_1_start": "0xfffffff0067c84cc",
+      "ios11_4_1_size": 3988,
+      "similarity": 0.8849,
+      "skeleton_equal": false,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006844840",
+      "ios11_0_size": 268,
+      "ios11_0_n_insns": 67,
+      "strings": [
+        "  %s : %d assert broken \n",
+        "/BuildRoot/Library/Caches/com.apple.xbs/Sources/AppleD5500/AppleD5500-164/IMG/codec/h264/h264CmdBuf.cpp",
+        "BuildRegister num_slice_groups_minus1 >=1 not supported"
+      ],
+      "ios11_4_1_start": "0xfffffff0067c993c",
+      "ios11_4_1_size": 268,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006847ea4",
+      "ios11_0_size": 1376,
+      "ios11_0_n_insns": 344,
+      "strings": [
+        "    column_width_minus1[%d]             \t= %d\n",
+        "    row_height_minus1[%d]               \t= %d\n",
+        " PPS Range Extension\n",
+        "----------------------------------------------------------\n",
+        "==========================================================\n",
+        "Picture Parameter Set\n",
+        "beta_offset_div2                        \t= %d\n",
+        "cabac_init_present_flag                 \t= %d\n",
+        "cb_qp_offset_list[%d]                    \t= %d\n",
+        "chroma_qp_offset_list_enabled_flag       \t= %d\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067ccfd8",
+      "ios11_4_1_size": 1376,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    },
+    {
+      "ios11_0_start": "0xfffffff006848730",
+      "ios11_0_size": 1272,
+      "ios11_0_n_insns": 318,
+      "strings": [
+        "\tDeltaPocMsbCycleLt[%d]            \t= %d\n",
+        "\tPocLsbLt[%d]                      \t= %d\n",
+        "\tUsedByCurrPicLt[%d]               \t= %d\n",
+        "\tdelta_poc_msb_present_flag[%d]    \t= %d\n",
+        "    list_entry_l0[%d]                \t= %d\n",
+        "    list_entry_l1[%d]                \t= %d\n",
+        "==========================================================\n",
+        "CurrRpsIdx                          \t= %d\n",
+        "NumPocTotalCurr                     \t= %d\n",
+        "Slice Segment Header\n"
+      ],
+      "ios11_4_1_start": "0xfffffff0067cd864",
+      "ios11_4_1_size": 1272,
+      "similarity": 1.0,
+      "skeleton_equal": true,
+      "match_grade": "MATCH_HEURISTIC"
+    }
+  ],
+  "ios11_4_1_anchor_mapping": [
+    {
+      "anchor": "I11_START_HEVCSUP",
+      "ios11_4_1_addr": "0xfffffff006791b34",
+      "ios11_4_1_func_start": "0xfffffff0067913e0",
+      "ios11_0_func_start": "0xfffffff00680c3fc",
+      "ios11_0_func_size": 1376,
+      "similarity": 0.626,
+      "match_grade": "MATCH_INFERRED",
+      "description": "AppleD5500::start() HEVCSupported gate (deviceType<=10 and mask 0x680)"
+    },
+    {
+      "anchor": "I11_CREATE_HEVC_OBJ",
+      "ios11_4_1_addr": "0xfffffff00679910c",
+      "ios11_4_1_func_start": "0xfffffff006798f18",
+      "ios11_0_func_start": "0xfffffff006813f98",
+      "ios11_0_func_size": 1428,
+      "similarity": 0.9719,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "CreateDecoder codec==3 -> __Znwm(0x137318) -> VACreateDecodeDeviceHEVC thunk 0x679b384"
+    },
+    {
+      "anchor": "I11_RUNCOMMAND",
+      "ios11_4_1_addr": "0xfffffff0067930b8",
+      "ios11_4_1_func_start": "0xfffffff0067930b8",
+      "ios11_0_func_start": null,
+      "match_grade": "UNMATCHED_INFERRED",
+      "description": "runCommand entry (IOCommandGate action)"
+    },
+    {
+      "anchor": "I11_SUBMIT_INT",
+      "ios11_4_1_addr": "0xfffffff0067935e8",
+      "ios11_4_1_func_start": "0xfffffff0067935e8",
+      "ios11_0_func_start": "0xfffffff00680e5ec",
+      "ios11_0_func_size": 1652,
+      "similarity": 0.9505,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "submitCommandInternal entry"
+    },
+    {
+      "anchor": "I11_CMD12",
+      "ios11_4_1_addr": "0xfffffff0067946cc",
+      "ios11_4_1_func_start": "0xfffffff0067946cc",
+      "ios11_0_func_start": "0xfffffff00680f698",
+      "ios11_0_func_size": 456,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "runCommand cmd12 handler entry"
+    },
+    {
+      "anchor": "I11_LOAD_FW_START",
+      "ios11_4_1_addr": "0xfffffff006795874",
+      "ios11_4_1_func_start": "0xfffffff006795874",
+      "ios11_0_func_start": "0xfffffff006810914",
+      "ios11_0_func_size": 148,
+      "similarity": 0.8706,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "LoadFirmwareAndStartCore 0x6795874 incl. deviceType 9/10 integration reg 0x4 bit12 + 50us delay and clear 0x2014"
+    },
+    {
+      "anchor": "I11_FW_CHAIN",
+      "ios11_4_1_addr": "0xfffffff006792b10",
+      "ios11_4_1_func_start": "0xfffffff006792b10",
+      "ios11_0_func_start": "0xfffffff00680daf4",
+      "ios11_0_func_size": 92,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "boot chain 0x6792b10: calls 0x679e8dc, 0x679fd18, 0x679fa18, 0x679f4f4"
+    },
+    {
+      "anchor": "I11_KNOWN_STATE_V1",
+      "ios11_4_1_addr": "0xfffffff00679e8dc",
+      "ios11_4_1_func_start": "0xfffffff00679e8dc",
+      "ios11_0_func_start": "0xfffffff006819860",
+      "ios11_0_func_size": 368,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Known state v1: 0x440 clocks, 0x460 pipe select, 0x4020/0x3020 resets, 0x400 pulse, 0x1008=0x10000000 poll, 0x418=0/0x414=0xffff0000"
+    },
+    {
+      "anchor": "I11_KNOWN_STATE_V2",
+      "ios11_4_1_addr": "0xfffffff00679ea4c",
+      "ios11_4_1_func_start": "0xfffffff00679ea4c",
+      "ios11_0_func_start": "0xfffffff0068199d0",
+      "ios11_0_func_size": 312,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Known state v2: same reset value, MTX clock poll first attempt only, 0x2000 read, 0x414=0xffffffff"
+    },
+    {
+      "anchor": "I11_CORE_ID_REV",
+      "ios11_4_1_addr": "0xfffffff00679ed88",
+      "ios11_4_1_func_start": "0xfffffff00679ecf8",
+      "ios11_0_func_start": "0xfffffff006819c7c",
+      "ios11_0_func_size": 820,
+      "similarity": 0.9317,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "GetCoreRev reads CORE_REV 0x640 and CORE_ID 0x630"
+    },
+    {
+      "anchor": "I11_BOOT_MTX",
+      "ios11_4_1_addr": "0xfffffff00679f1c4",
+      "ios11_4_1_func_start": "0xfffffff00679f1c4",
+      "ios11_0_func_start": "0xfffffff00681a148",
+      "ios11_0_func_size": 420,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "MTX boot block 0x679f1c4: 0x460=1, 0x4020=0x30000, 0x344=0, 0x340=((fw_words+15)&~7&~0x10000)|0x10000, 0x504=0x80000000, 0x4004=0, 0x6a18=7, 0x6a0c=0, 0x6a00=fw desc+0x10, 0x6a14=0x350, 0x6a08=0x1000000, 0x6a04=0x22000000|fw_words then 0x22010000|fw_words"
+    },
+    {
+      "anchor": "I11_POSTBOOT",
+      "ios11_4_1_addr": "0xfffffff00679f368",
+      "ios11_4_1_func_start": "0xfffffff00679f368",
+      "ios11_0_func_start": "0xfffffff00681a2ec",
+      "ios11_0_func_size": 396,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Core discovery/init 0x679f368: 0x440 clock set, 0x200=1, 0x208=core[0xb4]-1, 0x1080 read, 0x1010=0, 0x1020=gart_dir>>8, 0x1070=0x10 if 40-bit, clear 0x2014/0x2010/0x200c/0x201c/0x2020/0x2028/0x2030/0x2008, write 0x202c, read 0x2000"
+    },
+    {
+      "anchor": "I11_INIT_MSG",
+      "ios11_4_1_addr": "0xfffffff00679f4f4",
+      "ios11_4_1_func_start": "0xfffffff00679f4f4",
+      "ios11_0_func_start": "0xfffffff00681a478",
+      "ios11_0_func_size": 664,
+      "similarity": 0.9758,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "InitMessageBuffers 0x679f4f4: 0x202c/0x1000 RMW/0x460/0x4060..0x4078/0x3030/0x3038, 5-word 0x80 init message, ready check, SendMessage, seq increment"
+    },
+    {
+      "anchor": "I11_INIT_MSG_5WORD",
+      "ios11_4_1_addr": "0xfffffff00679f6b0",
+      "ios11_4_1_func_start": "0xfffffff00679f4f4",
+      "ios11_0_func_start": "0xfffffff00681a478",
+      "ios11_0_func_size": 664,
+      "similarity": 0.9758,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "5-word init message build 0x679f6c4..0x679f714 (0x80, 5 words, fw_va=[[core+0x28]+0x10], pages=[core+0xbc]>>12, seq byte, 0xffff0000 sentinel)"
+    },
+    {
+      "anchor": "I11_READY_CHECK",
+      "ios11_4_1_addr": "0xfffffff00679f7b4",
+      "ios11_4_1_func_start": "0xfffffff00679f784",
+      "ios11_0_func_start": "0xfffffff00681a710",
+      "ios11_0_func_size": 208,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "FirmwareReadyCheck 0x679f784: poll 0x2014 == 0xa5a5a5a5 (1000 x 1000us), then read 0x2024 and 0x2018, store hi16/lo16"
+    },
+    {
+      "anchor": "I11_SEND_MSG_DOORBELL",
+      "ios11_4_1_addr": "0xfffffff00679f854",
+      "ios11_4_1_func_start": "0xfffffff00679f854",
+      "ios11_0_func_start": "0xfffffff00681a7e0",
+      "ios11_0_func_size": 428,
+      "similarity": 0.972,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "SendMessage 0x679f854: calls ready check, FIFO free, doorbell 0x88=1, flush read 0x2000"
+    },
+    {
+      "anchor": "I11_IRQ_HELPERS",
+      "ios11_4_1_addr": "0xfffffff00679fa18",
+      "ios11_4_1_func_start": "0xfffffff00679fa18",
+      "ios11_0_func_start": "0xfffffff00681a9a4",
+      "ios11_0_func_size": 52,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "IRQ helpers: enable 0x418=0x100000, status 0x410 bit20 (ubfx #20,#1), clear 0x414=0x100000"
+    },
+    {
+      "anchor": "I11_PROBE_HW",
+      "ios11_4_1_addr": "0xfffffff00679fc94",
+      "ios11_4_1_func_start": "0xfffffff00679fa7c",
+      "ios11_0_func_start": "0xfffffff00681aa08",
+      "ios11_0_func_size": 676,
+      "similarity": 0.9464,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Core probe: 0x500 MTX_MEM_CFG formula, 0x1080 (w&0xf0)==0x80, 0x1084 bit29"
+    },
+    {
+      "anchor": "I11_INDEX_CLEAR",
+      "ios11_4_1_addr": "0xfffffff00679fda4",
+      "ios11_4_1_func_start": "0xfffffff00679fd94",
+      "ios11_0_func_start": "0xfffffff00681ad28",
+      "ios11_0_func_size": 104,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Ring index clear sequence 0x679fd94: 0x201c=0, 0x2020=0, 0x2028=0, 0x2030=0"
+    },
+    {
+      "anchor": "I11_PFW_ENTRY",
+      "ios11_4_1_addr": "0xfffffff0067a0080",
+      "ios11_4_1_func_start": "0xfffffff0067a0080",
+      "ios11_0_func_start": "0xfffffff00681b004",
+      "ios11_0_func_size": 1320,
+      "similarity": 0.9217,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "ProcessFWMessages entry 0x67a0080"
+    },
+    {
+      "anchor": "I11_PFW_200C",
+      "ios11_4_1_addr": "0xfffffff0067a0198",
+      "ios11_4_1_func_start": "0xfffffff0067a0080",
+      "ios11_0_func_start": "0xfffffff00681b004",
+      "ios11_0_func_size": 1320,
+      "similarity": 0.9217,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "0xc0 completion handling reads FW_PC reg 0x200c"
+    },
+    {
+      "anchor": "I11_PFW_MASK",
+      "ios11_4_1_addr": "0xfffffff0067a02fc",
+      "ios11_4_1_func_start": "0xfffffff0067a0080",
+      "ios11_0_func_start": "0xfffffff00681b004",
+      "ios11_0_func_size": 1320,
+      "similarity": 0.9217,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "0xC6..0xE4 error id mask 0x78007800 (0xE0 -> unknown)"
+    },
+    {
+      "anchor": "I11_SUBMIT_MSG",
+      "ios11_4_1_addr": "0xfffffff0067938a0",
+      "ios11_4_1_func_start": "0xfffffff0067935e8",
+      "ios11_0_func_start": "0xfffffff00680e5ec",
+      "ios11_0_func_size": 1652,
+      "similarity": 0.9505,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "submitCommandInternal 0x67938a0..0x6793b40: magic checks 0x80000007/0xabcdefab, [subcmd+0x58] kind 4->0x88 / 3->0x87 / else 0x81, nwords 6/7 via [core+0x25], f34 [x23+0x34]->[sp+0xc0], fields +0x10/+0x14/+0x18/+0x1c/+0x30, last?0x4004:0x2000/0, GART dirty 0x1008=0xf00/0xf0000"
+    },
+    {
+      "anchor": "I11_HEVC_PARSE_VPS",
+      "ios11_4_1_addr": "0xfffffff0067ab368",
+      "ios11_4_1_func_start": "0xfffffff0067ab368",
+      "ios11_0_func_start": "0xfffffff006826450",
+      "ios11_0_func_size": 2132,
+      "similarity": 0.9756,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC_RBSP::parseVPS entry 0x67ab368"
+    },
+    {
+      "anchor": "I11_HEVC_PARSE_SPS",
+      "ios11_4_1_addr": "0xfffffff0067ac9b0",
+      "ios11_4_1_func_start": "0xfffffff0067ac9b0",
+      "ios11_0_func_start": "0xfffffff006827aac",
+      "ios11_0_func_size": 5240,
+      "similarity": 0.9086,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC_RBSP::parseSPS entry 0x67ac9b0"
+    },
+    {
+      "anchor": "I11_HEVC_PARSE_PPS",
+      "ios11_4_1_addr": "0xfffffff0067afa64",
+      "ios11_4_1_func_start": "0xfffffff0067afa64",
+      "ios11_0_func_start": "0xfffffff00682ab60",
+      "ios11_0_func_size": 3676,
+      "similarity": 0.9738,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC_RBSP::parsePPS entry 0x67afa64"
+    },
+    {
+      "anchor": "I11_HEVC_SLICE_HDR",
+      "ios11_4_1_addr": "0xfffffff0067b17d0",
+      "ios11_4_1_func_start": "0xfffffff0067b17d0",
+      "ios11_0_func_start": "0xfffffff00682c8ec",
+      "ios11_0_func_size": 5004,
+      "similarity": 0.9576,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC slice header parser entry 0x67b17d0"
+    },
+    {
+      "anchor": "I11_HEVC_SLICE_REGS",
+      "ios11_4_1_addr": "0xfffffff0067bad1c",
+      "ios11_4_1_func_start": "0xfffffff0067bacc0",
+      "ios11_0_func_start": "0xfffffff006835db8",
+      "ios11_0_func_size": 768,
+      "similarity": 1.0,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC slice CMD register program, iOS 11.4.1: 0x3098, 0x30a0, 0x30a8, 0x30b0, 0x3080, 0x3120 x4, 0x3400/0x3404/0x3408, 0x3410, 0x3414, 0x3440 x12, 0x3480 x12"
+    },
+    {
+      "anchor": "I11_HEVC_3090_3094",
+      "ios11_4_1_addr": "0xfffffff0067bb004",
+      "ios11_4_1_func_start": "0xfffffff0067bafc0",
+      "ios11_0_func_start": "0xfffffff0068360b8",
+      "ios11_0_func_size": 5672,
+      "similarity": 0.9429,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x3090/0x3094 written as 0 first and patched later (matches Orchard w3090/w3094)"
+    },
+    {
+      "anchor": "I11_HEVC_7474",
+      "ios11_4_1_addr": "0xfffffff0067bc3c0",
+      "ios11_4_1_func_start": "0xfffffff0067bafc0",
+      "ios11_0_func_start": "0xfffffff0068360b8",
+      "ios11_0_func_size": 5672,
+      "similarity": 0.9429,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "Conditional pair of 0x7474=0 writes (per-SoC flag) matches Orchard tail_7474 for versions 7/9 (T8010/T8011 false)"
+    },
+    {
+      "anchor": "I11_HEVC_ENTROPY1",
+      "ios11_4_1_addr": "0xfffffff0067bc76c",
+      "ios11_4_1_func_start": "0xfffffff0067bc700",
+      "ios11_0_func_start": "0xfffffff0068377f8",
+      "ios11_0_func_size": 2772,
+      "similarity": 0.9748,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC entropy regs 0x50c0, 0x5010, 0x5400 .."
+    },
+    {
+      "anchor": "I11_HEVC_ENTROPY2",
+      "ios11_4_1_addr": "0xfffffff0067bc83c",
+      "ios11_4_1_func_start": "0xfffffff0067bc700",
+      "ios11_0_func_start": "0xfffffff0068377f8",
+      "ios11_0_func_size": 2772,
+      "similarity": 0.9748,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x5050, 0x5030, 0x5480 x12, 0x54c0 x12"
+    },
+    {
+      "anchor": "I11_HEVC_5438_5440",
+      "ios11_4_1_addr": "0xfffffff0067bca40",
+      "ios11_4_1_func_start": "0xfffffff0067bc700",
+      "ios11_0_func_start": "0xfffffff0068377f8",
+      "ios11_0_func_size": 2772,
+      "similarity": 0.9748,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x5438 refs, 0x5434/0x543c, 0x5440, 0x5450"
+    },
+    {
+      "anchor": "I11_HEVC_RENDER",
+      "ios11_4_1_addr": "0xfffffff0067bcf08",
+      "ios11_4_1_func_start": "0xfffffff0067bc700",
+      "ios11_0_func_start": "0xfffffff0068377f8",
+      "ios11_0_func_size": 2772,
+      "similarity": 0.9748,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC render regs 0x703c, 0x7018, 0x70a0, 0x70a4, 0x70b0, 0x70b4, 0x71ac, 0x700c (flag 0x10), 0x7100 refs"
+    },
+    {
+      "anchor": "I11_HEVC_701C_7040",
+      "ios11_4_1_addr": "0xfffffff0067bd2dc",
+      "ios11_4_1_func_start": "0xfffffff0067bd1d8",
+      "ios11_0_func_start": "0xfffffff0068382cc",
+      "ios11_0_func_size": 548,
+      "similarity": 0.9635,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x701c cache policy and 0x7040 stride"
+    },
+    {
+      "anchor": "I11_HEVC_7200_WEIGHTS",
+      "ios11_4_1_addr": "0xfffffff0067bc308",
+      "ios11_4_1_func_start": "0xfffffff0067bafc0",
+      "ios11_0_func_start": "0xfffffff0068360b8",
+      "ios11_0_func_size": 5672,
+      "similarity": 0.9429,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x7024 weight denom / 0x7200 weights base"
+    },
+    {
+      "anchor": "I11_HEVC_5800_SCALING",
+      "ios11_4_1_addr": "0xfffffff0067b6958",
+      "ios11_4_1_func_start": "0xfffffff0067b686c",
+      "ios11_0_func_start": "0xfffffff006831a88",
+      "ios11_0_func_size": 1264,
+      "similarity": 0.9651,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "HEVC 0x5800 scaling-list register base"
+    },
+    {
+      "anchor": "I11_LAZY_BOOT",
+      "ios11_4_1_addr": "0xfffffff00679377c",
+      "ios11_4_1_func_start": "0xfffffff0067935e8",
+      "ios11_0_func_start": "0xfffffff00680e5ec",
+      "ios11_0_func_size": 1652,
+      "similarity": 0.9505,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "submitCommandInternal lazy firmware boot path 0x679377c.. and call LoadFirmwareAndStartCore at 0x6793bbc"
+    },
+    {
+      "anchor": "I11_LAZY_BOOT_CALL",
+      "ios11_4_1_addr": "0xfffffff006793bb8",
+      "ios11_4_1_func_start": "0xfffffff0067935e8",
+      "ios11_0_func_start": "0xfffffff00680e5ec",
+      "ios11_0_func_size": 1652,
+      "similarity": 0.9505,
+      "match_grade": "MATCH_HEURISTIC",
+      "description": "submitCommandInternal calls 0x6795874 LoadFirmwareAndStartCore when [driver+0x2290]==0 (0x6793bb8-0x6793bc4)"
+    }
+  ],
+  "function_status_summary": [],
+  "conclusions": [
+    "iOS 11.0 15A372 AppleD5500 (164.0.0) contains HEVC-related strings and structurally matching functions for the P1.3 iOS 11.4.1 core HEVC anchors examined; see mapping grades.",
+    "Existence and structural correspondence support a (10.3.3, 11.0] HEVC host introduction window; they do NOT prove byte-identical implementation or firmware acceptance/decoding.",
+    "Unmatched/low-confidence entries are marked MATCH_INFERRED/UNMATCHED_INFERRED and must not be described as identical.",
+    "No result changes KG0/M0 overall status: T0.6 is offline static evidence only; KG0 still needs CineDummy/ownership/v0.2/private ABI closure."
+  ],
+  "gate_status": {
+    "KG0_M0_offline": "PARTIAL_STATIC_EXTRACTION_COMPLETED / NOT_PASSED",
+    "KG1_KG5": "NOT RUN / BLOCKED"
+  }
+}

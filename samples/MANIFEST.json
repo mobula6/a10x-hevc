@@ -1,0 +1,109 @@
+{
+  "schema": "p2-samples-manifest/v1",
+  "note": "Normal HEVC sample baseline. Only compliant HEVC streams (no malformed or exploit streams, no firmware bytes). uint8 NAL type names follow H.265 Table 7-1; VCL types are 0..31.",
+  "samples": [
+    {
+      "name": "sample_main10_160x120_6f.h265",
+      "path": "samples/sample_main10_160x120_6f.h265",
+      "bytes": 6384,
+      "sha256": "af1281c6c1495535ed931b28880f8ba4aed929edbbff9986b665f3c5bb044e06",
+      "framing": "annexb",
+      "nal_count": 10,
+      "vcl_nal_count": 6,
+      "au_count": 6,
+      "nal_types": {
+        "TRAIL_N": 2,
+        "TRAIL_R": 3,
+        "IDR_N_LP": 1,
+        "VPS": 1,
+        "SPS": 1,
+        "PPS": 1,
+        "PREFIX_SEI": 1
+      },
+      "origin": "bundled_normal_hevc_sample",
+      "notes": "Compliant HEVC Main 10, 160x120, 6 frames. Used for parser and capability-boundary checks; the CineMonitor renderer path is 8-bit 4:2:0."
+    },
+    {
+      "name": "sample_main_128x96_6f.h265",
+      "path": "samples/sample_main_128x96_6f.h265",
+      "bytes": 5744,
+      "sha256": "27a65c307162dbc7469069ff7091d09e473daeb7f8cc0bca4a0496692d0e7253",
+      "framing": "annexb",
+      "nal_count": 10,
+      "vcl_nal_count": 6,
+      "au_count": 6,
+      "nal_types": {
+        "TRAIL_N": 2,
+        "TRAIL_R": 3,
+        "IDR_N_LP": 1,
+        "VPS": 1,
+        "SPS": 1,
+        "PPS": 1,
+        "PREFIX_SEI": 1
+      },
+      "origin": "bundled_normal_hevc_sample",
+      "notes": "Compliant HEVC Main 8-bit 4:2:0, 128x96, 6 frames (Annex B). Bundled for parser and DPB regression tests and as a small bit-exact comparison sample."
+    },
+    {
+      "name": "sample_main_128x96_6f_len4.h265",
+      "path": "samples/sample_main_128x96_6f_len4.h265",
+      "bytes": 5746,
+      "sha256": "a74599e55529ccb18cfca75d8bf016fdd65e3d997dcc51d7f8ff3c1ea162f3ea",
+      "framing": "length_prefix_4",
+      "nal_count": 10,
+      "vcl_nal_count": 6,
+      "au_count": 6,
+      "nal_types": {
+        "TRAIL_N": 2,
+        "TRAIL_R": 3,
+        "IDR_N_LP": 1,
+        "VPS": 1,
+        "SPS": 1,
+        "PPS": 1,
+        "PREFIX_SEI": 1
+      },
+      "origin": "bundled_normal_hevc_sample",
+      "notes": "Same 128x96 stream as sample_main_128x96_6f.h265, re-framed with 4-byte length prefixes. Used to check the length-prefixed parser path."
+    },
+    {
+      "name": "vt_hevc_1080p30_30f.h265",
+      "path": "samples/vt_hevc_1080p30_30f.h265",
+      "bytes": 492335,
+      "sha256": "a43b9da82fb8f3107829040a3a6365bd337d2de033a939cbc18e0fdde9a464b0",
+      "framing": "annexb",
+      "nal_count": 34,
+      "vcl_nal_count": 30,
+      "au_count": 30,
+      "nal_types": {
+        "TRAIL_R": 29,
+        "IDR_N_LP": 1,
+        "VPS": 1,
+        "SPS": 1,
+        "PPS": 1,
+        "PREFIX_SEI": 1
+      },
+      "origin": "generated_by_tools/vt_hevc_gen.m_host_macos_videotoolbox",
+      "notes": "1920x1080@30, 30 frames, synthetic test pattern encoded with the macOS VideoToolbox HEVC encoder via tools/vt_hevc_gen.m. Annex B, video only."
+    },
+    {
+      "name": "vt_hevc_1080p60_60f.h265",
+      "path": "samples/vt_hevc_1080p60_60f.h265",
+      "bytes": 987612,
+      "sha256": "459cd1faf6ebe21b939a96ee8452e8a08b3d83379e47449057ccec0ec489ee1e",
+      "framing": "annexb",
+      "nal_count": 64,
+      "vcl_nal_count": 60,
+      "au_count": 60,
+      "nal_types": {
+        "TRAIL_R": 59,
+        "IDR_N_LP": 1,
+        "VPS": 1,
+        "SPS": 1,
+        "PPS": 1,
+        "PREFIX_SEI": 1
+      },
+      "origin": "generated_by_tools/vt_hevc_gen.m_host_macos_videotoolbox",
+      "notes": "1920x1080@60, 60 frames, synthetic test pattern encoded with the macOS VideoToolbox HEVC encoder via tools/vt_hevc_gen.m. Annex B, video only."
+    }
+  ]
+}

@@ -1,0 +1,2487 @@
+{
+  "schema": "p2-vt-repeatability-baseline/v1",
+  "tool": "tools/vt_hevc_gen.m (decode mode) + tools/sample_reference.py",
+  "host": {
+    "arch": "arm64",
+    "os": "Darwin 24.6.0",
+    "note": "Host macOS VideoToolbox VTDecompressionSession (Apple M1 host). NOT iOS 10.3.3, NOT A10X, NOT AppleD5500 hardware."
+  },
+  "generated_on": "2026-12-16",
+  "pixel_format": "420v (kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange), NV12 2-plane",
+  "hash_scope": "SHA-256 over active pixel rows only (Y rows then UV rows for sha256_nv12); stride padding excluded; row-major top-down",
+  "runs": [
+    {
+      "name": "vt_hevc_1080p30_30f",
+      "file": "samples/vt_hevc_1080p30_30f.h265",
+      "origin": "generated_host_videotoolbox",
+      "bytes": 492335,
+      "sha256": "a43b9da82fb8f3107829040a3a6365bd337d2de033a939cbc18e0fdde9a464b0",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames_requested": 30,
+      "annexb_nal_count": 34,
+      "param_set_count": 3,
+      "au_count": 30,
+      "frames_decoded": 30,
+      "decode_error_count": 0,
+      "decoder": "VideoToolbox VTDecompressionSession (host macOS, no device)",
+      "pixel_format": "420v (kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange), NV12 2-plane",
+      "hash_scope": "SHA-256 over active pixel rows only (Y rows then UV rows for sha256_nv12); padding/stride excluded",
+      "frames": [
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 0,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0,
+          "sha256_nv12": "35aad1f12dc99b59cef70bb06ab251efb987ea220f7a56769e543d386a11f2fb",
+          "sha256_uv": "51498aad6731b1a22645778c26e77fee65fa4f27856158288f79eddd57777f40",
+          "sha256_y": "902751ba9cce417ea6b7bda686f7cdd116a36814f7a7fb4df844d9a4fadf3659",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 1,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.001,
+          "sha256_nv12": "581c099b7e04154349c1f12a0f2c935bd5f52f22ce7c832fb9998604f6bfd401",
+          "sha256_uv": "8ce6228b5565bcdac1e91dea27e69e802a1ad36cbb85eaf85d81f1ed4e0efc8a",
+          "sha256_y": "b0126544832eda0307308e3372dfe18205494977833914cc485b9e7d5648786e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 2,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.002,
+          "sha256_nv12": "d6b391485f6e1acb243387b26937269e4bbe5f3644afa12a4f150abd60e5dc19",
+          "sha256_uv": "3291886df6b938515cfae37eddc8bc69392d6a7356d893acb450816b48c85b21",
+          "sha256_y": "40c032f15bdaf334d164f93dc0fdb9f1f086d43f46bd7756ecfd2368145788e6",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 3,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.003,
+          "sha256_nv12": "c15fd0206b2a501f0979967df8d64f78eb4a5e755086d48769c73cb53098948a",
+          "sha256_uv": "cb482e93975056838e20582bf420cb0f49b0d2b60f2823867cb2b9956ba80cde",
+          "sha256_y": "fe822019d5f16179d12e01f59da3c775d0c1e2e90187ae1ea5f507b31e7e772b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 4,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.004,
+          "sha256_nv12": "344089963a78f4def8a9250163d641c83db842fbc2850b321c3138c8394dea24",
+          "sha256_uv": "d13bf3c0ff9b22912426fb0200b788c9bc5ba1ab58bd5cb6906a7a0e1c34f2b2",
+          "sha256_y": "a9b2f37606cfea97adb321195ec8f396bb6b14ad10452c556c4f7f2d75641b2d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 5,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.005,
+          "sha256_nv12": "1d695006711336f6d9e30156a998b1cf931430d2a37446824556cc54159c3ce8",
+          "sha256_uv": "cf65496f0c3e2156fc0a2fedb53766e4e61333a72ddb7a4afe2b3b1a02ab3870",
+          "sha256_y": "e736eb613514fb769e7fff1719aa32122868a4602c93c122793b207b9adfafa1",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 6,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.006,
+          "sha256_nv12": "352b5a952cf54babac5f985fa80749a006fa13d8aa07d3f1a0e01db8e1bb5fbd",
+          "sha256_uv": "5adf042e8a7d7b38d2300921c2574830f8a96d9dca98d3aa791901afe75ec6eb",
+          "sha256_y": "aa5e31f27c75a78fee28500808c48498773a0cff1354b7f4054a5ed7e5c6e3fb",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 7,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.007,
+          "sha256_nv12": "89bf5cc7e43e61663754ae2b9439c822f85269457656460876001a711373cf48",
+          "sha256_uv": "9e9ed5ca0a7960c8f8a3c8d5230383fb1c1b61ffd398c39fe2580261f5129850",
+          "sha256_y": "a785e1fda510032e438d70f0b9aa62b9e740b5051346bb23f6b3a282496cd903",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 8,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.008,
+          "sha256_nv12": "4cb18b5ef94d2664e7799d19002c96a602d4c291ca89dcc625c05c0b6552e1aa",
+          "sha256_uv": "85a591746cbb8f7971904acc980e975c50693028581ff7812efd7ef47a824ac1",
+          "sha256_y": "b4e6e62d9afe436cc42d01619bc98b52487f03ac117a314aeae129bdfeef4847",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 9,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.009,
+          "sha256_nv12": "7bdfc2de48bc8197207455ff2c12775a48874d70140c909991149a8904fd5f48",
+          "sha256_uv": "40330eca5e79c69e32ae8cf566efb5d079883060e9c2290f6d0672e3d08fb3c2",
+          "sha256_y": "6701465c64b690a73a8464cf764d14b9b2dde05a050310b2d8577fed1345e6bd",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 10,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.01,
+          "sha256_nv12": "11599209098d0a3e0097d32fb71c3e0448b05b0963ca7142228087bf409a89ed",
+          "sha256_uv": "2602ab092821d05a8ae288d8dda3ab40d5840f86ec19e3c18181053d44a6650a",
+          "sha256_y": "4f0ff6783f038c76dda508abfd205cd572e685a99641ecd74851a3da31472b73",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 11,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.011,
+          "sha256_nv12": "46c446f828680c842554940824abe3a9812ed926bd21f928a4b07c00766d463c",
+          "sha256_uv": "b2a53b964cc037aa8eecf98120af1df48aa344bd2bab50fcc0d7f941b4677410",
+          "sha256_y": "e95eeef85c1e96afc47455ee6ee5929d122568d9a3a7299db68186809c64a1c8",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 12,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.012,
+          "sha256_nv12": "d41e53ae7ea9750dfec93d36a08200509507671c98b28f961568f33cb37e9c75",
+          "sha256_uv": "14dad5687a84d84e63d2bec8cc74078980cc0c492c05e647c080bedfbb7f7ea5",
+          "sha256_y": "0fb7714650814dee14017e1412f85c4384f32967ec8df4e3ca760b6b9ecfb222",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 13,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.013,
+          "sha256_nv12": "8a40baf73cb8f3fb958f045cad1d7384b3cdc3bdb94d61656de115ee5e0b9727",
+          "sha256_uv": "4ca4d927af27a5f9044de9f5d5300a95cea77ff9133cf9a1834c6f6fc9e325c5",
+          "sha256_y": "dc9be1402c8f9d75d8ca3c62569bb729ae95c38ef0b4b798c607cae8d9ef055b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 14,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.014,
+          "sha256_nv12": "d0db5207c3f95d07b28bc660fe6eefe1879dc7eece39f6230f83bf0f8043ea6e",
+          "sha256_uv": "daf55d463dbd880e7b5cbb7bc24139dec803ef45e63b1277d3bc8e0272b47fae",
+          "sha256_y": "f3285ee4a3ef5dd879364a374b3c5c80a2cafeb982ecbac3b0fc8c1e5194f6f9",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 15,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.015,
+          "sha256_nv12": "4e36db6fb9aa412b54eda2e8330a20b2f96f79a6561609d3c1d234eac865d3f9",
+          "sha256_uv": "0a5b4fa6c8270e0372950548fe0e818f8ec7e5417c7b2bed4aa9b5d4b6538532",
+          "sha256_y": "8bbe46c5ee249b2b1eef6ea7b6da869bd3727d3739b37ab5b8d0caa29f221754",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 16,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.016,
+          "sha256_nv12": "be6199bfe79907770275383a2d2596846a59262ccf01daf6e9828903d0ea6810",
+          "sha256_uv": "3a40f304ff89d5d3bce85b21c8fdaf4fbc78dd9b30b074f6d3fc6857a9e33b4c",
+          "sha256_y": "8343d51ed1ef27519e026fedd4dcca563ee78115338d10c5b74926d300e4dfac",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 17,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.017,
+          "sha256_nv12": "b052e0c8c129094a806e3aa9d10724309915021e4619ed0a2cea0a0d3e9cc49d",
+          "sha256_uv": "57cf66ed538c793c283ae867ec169bf664ff99c15fa754827367922139c89a83",
+          "sha256_y": "a5a1c86ca5c5ca89797c04d28cc0e7d8fd47024baa9fa396fdb7f038e98047e9",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 18,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.018,
+          "sha256_nv12": "331b4d27753ddee3aadcd9277ca8cf9656754a1f53a778cbad5de30096c64579",
+          "sha256_uv": "ebacb235a58dc624c22fbe1d45fee7a0c46613e3d475dcbb59036082c99ca27b",
+          "sha256_y": "f836b3a4398ac51cee32a35b4d0e596428143bcfa0529616f3cba826ccc00eac",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 19,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.019,
+          "sha256_nv12": "41f7ecfda3734330554c08e54aa8c750cb1a2ed975a2d689c929809127ecd36f",
+          "sha256_uv": "d6bc7053a4becbfb34a49a1f6f9280ef121c8a95b7cfacbec93908c634831286",
+          "sha256_y": "1f54773493e13eab36edfce5e461d3d50dd45d27a4b617533d22177503ba2808",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 20,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.02,
+          "sha256_nv12": "588b749d7cf956c8836f183706584e1d9e71d5181b10db184cf1610c1b1fb883",
+          "sha256_uv": "072d970e798ec5d0d14b2f86c0c31c5de569b9a4066416054dfb4c71e58aa9c6",
+          "sha256_y": "01ccaf0a40742cf52b0cebff1af0d5bbb67244367242f86648b73b9564770b4b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 21,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.021,
+          "sha256_nv12": "fe79626abad851ade858210c0ac591d9e42ac5ee6c36f6e00eb18ad511bc2047",
+          "sha256_uv": "ed73cbf1490a8815aba2c6737bfd1b92358ead18742487b28da537388de8e95c",
+          "sha256_y": "c81d8582d250e1a9e2452ed331314e51978204f84375a58f7da63e78e7efe868",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 22,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.022,
+          "sha256_nv12": "7b5ebd6cb91abfb05c3e8a13e4fc2b0494639081867a43fe1771b9ec62a7395b",
+          "sha256_uv": "7cf0b746d90a8718eaa9aaaf9d743b49d1d7f4c05a2f1990ef973e7307ded87f",
+          "sha256_y": "b8757b321cddc9e5552630767a4c562d3dc2131dda4bb3539e64ef533ae0d1a3",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 23,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.023,
+          "sha256_nv12": "0d9846b65de867360bc3bf1b794029506a0ad31bdd694795dc05bc801ea5f543",
+          "sha256_uv": "cd809820cc06c5aa17b268b927c8228669c907a8068abc085a2be166ea5df41c",
+          "sha256_y": "93617b278e4166aa88ea2cace86b1fee059e81590847bbfb8008e506da19436d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 24,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.024,
+          "sha256_nv12": "f159ec051aacfd477cd8b180de162c82cf767645a43c2defe2e6675dab0ea1eb",
+          "sha256_uv": "73c4e46a818fdb0bdf06158fc1a00f2d996664416cbe87e7b9380f25cfdcab57",
+          "sha256_y": "0ca4f3cbefa70a3339700e06d791c28c90b615794410a19bd351ac64cb4f155a",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 25,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.025,
+          "sha256_nv12": "56a57f9453e382b4cb2d306c11e060458b768e94e6ee678566186e4e1bed7637",
+          "sha256_uv": "88f21e0fe37063351573aead5112290ec443e4f8704d2f35828166588fc03526",
+          "sha256_y": "31b0b89e757d76d16f4cdc30ac47dc11f98b247252bdfa2960a319d36f0c2911",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 26,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.026,
+          "sha256_nv12": "04fc9e58abaee1fc230d424d01378c52929273c97d8953c6547e61af0f4be454",
+          "sha256_uv": "974889c737ff0afb75f31fe263a0c00e3b09950095ebe7bd37009796cb10210a",
+          "sha256_y": "d0b0bcbff16fd391ff4d447a2b4e12fd4d467e152981ddc730405420a2228694",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 27,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.027,
+          "sha256_nv12": "9a6c7925edb2409f7c9043192e0c26ca9748931bf8a151d57993767ea1ba979c",
+          "sha256_uv": "41a04c732fe034712a49be22fb3ce1276fb71a602aa9b67684f463fb3b5ae7a0",
+          "sha256_y": "578839b3f40f5927c2dba05068aeb3753bbf998ca22cbfeb7b248912d036c103",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 28,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.028,
+          "sha256_nv12": "bb13a2a016a66ea987a81bd03f42e61cb17f06dccd83413bece8824737b44454",
+          "sha256_uv": "c7723b36d1b7e20c0b5efdc46d56740be5e05c8bf7ac8b41c43cb36c30e1532b",
+          "sha256_y": "fb56612418d3482d745c8988e29be9f978ff6becb761d48aae5fac5437b5e4ae",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 29,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.029,
+          "sha256_nv12": "a676c8c561435e33f8cbb94fed7f033973557a887ae5bbb15dab72ab7129e058",
+          "sha256_uv": "e7e9c9d16bc2e1dfd72dc76c5fea3bf5eeef4dc47c62a2239d2be502aa697e5f",
+          "sha256_y": "493f006aab180461aab5fdd222a4df8c1363303026ced801fcabfa90644292ef",
+          "width": 1920
+        }
+      ],
+      "role": "host_vt_repeatability_only"
+    },
+    {
+      "name": "vt_hevc_1080p60_60f",
+      "file": "samples/vt_hevc_1080p60_60f.h265",
+      "origin": "generated_host_videotoolbox",
+      "bytes": 987612,
+      "sha256": "459cd1faf6ebe21b939a96ee8452e8a08b3d83379e47449057ccec0ec489ee1e",
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "frames_requested": 60,
+      "annexb_nal_count": 64,
+      "param_set_count": 3,
+      "au_count": 60,
+      "frames_decoded": 60,
+      "decode_error_count": 0,
+      "decoder": "VideoToolbox VTDecompressionSession (host macOS, no device)",
+      "pixel_format": "420v (kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange), NV12 2-plane",
+      "hash_scope": "SHA-256 over active pixel rows only (Y rows then UV rows for sha256_nv12); padding/stride excluded",
+      "frames": [
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 0,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0,
+          "sha256_nv12": "35aad1f12dc99b59cef70bb06ab251efb987ea220f7a56769e543d386a11f2fb",
+          "sha256_uv": "51498aad6731b1a22645778c26e77fee65fa4f27856158288f79eddd57777f40",
+          "sha256_y": "902751ba9cce417ea6b7bda686f7cdd116a36814f7a7fb4df844d9a4fadf3659",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 1,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.001,
+          "sha256_nv12": "581c099b7e04154349c1f12a0f2c935bd5f52f22ce7c832fb9998604f6bfd401",
+          "sha256_uv": "8ce6228b5565bcdac1e91dea27e69e802a1ad36cbb85eaf85d81f1ed4e0efc8a",
+          "sha256_y": "b0126544832eda0307308e3372dfe18205494977833914cc485b9e7d5648786e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 2,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.002,
+          "sha256_nv12": "d6b391485f6e1acb243387b26937269e4bbe5f3644afa12a4f150abd60e5dc19",
+          "sha256_uv": "3291886df6b938515cfae37eddc8bc69392d6a7356d893acb450816b48c85b21",
+          "sha256_y": "40c032f15bdaf334d164f93dc0fdb9f1f086d43f46bd7756ecfd2368145788e6",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 3,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.003,
+          "sha256_nv12": "c15fd0206b2a501f0979967df8d64f78eb4a5e755086d48769c73cb53098948a",
+          "sha256_uv": "cb482e93975056838e20582bf420cb0f49b0d2b60f2823867cb2b9956ba80cde",
+          "sha256_y": "fe822019d5f16179d12e01f59da3c775d0c1e2e90187ae1ea5f507b31e7e772b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 4,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.004,
+          "sha256_nv12": "344089963a78f4def8a9250163d641c83db842fbc2850b321c3138c8394dea24",
+          "sha256_uv": "d13bf3c0ff9b22912426fb0200b788c9bc5ba1ab58bd5cb6906a7a0e1c34f2b2",
+          "sha256_y": "a9b2f37606cfea97adb321195ec8f396bb6b14ad10452c556c4f7f2d75641b2d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 5,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.005,
+          "sha256_nv12": "1d695006711336f6d9e30156a998b1cf931430d2a37446824556cc54159c3ce8",
+          "sha256_uv": "cf65496f0c3e2156fc0a2fedb53766e4e61333a72ddb7a4afe2b3b1a02ab3870",
+          "sha256_y": "e736eb613514fb769e7fff1719aa32122868a4602c93c122793b207b9adfafa1",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 6,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.006,
+          "sha256_nv12": "352b5a952cf54babac5f985fa80749a006fa13d8aa07d3f1a0e01db8e1bb5fbd",
+          "sha256_uv": "5adf042e8a7d7b38d2300921c2574830f8a96d9dca98d3aa791901afe75ec6eb",
+          "sha256_y": "aa5e31f27c75a78fee28500808c48498773a0cff1354b7f4054a5ed7e5c6e3fb",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 7,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.007,
+          "sha256_nv12": "f2826c2397d20def5029bdc9326443fc3ab30e02659c583d1c6d9b8bae4507bb",
+          "sha256_uv": "e96e10ec13082d633055fa9075188417150e0616b6b90db37dd2e02bea923ab2",
+          "sha256_y": "8f5056a3b124dc2c805b501eb5d604e6e62a9a25b4f259ea44929b3447b2b50e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 8,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.008,
+          "sha256_nv12": "7ff52fcece6acdbf8ea6cfcc6e45e07aef06c2cf025df724985a7f46461a2d8a",
+          "sha256_uv": "89c7160bf0a63de7f94fa154d98219b144dfb1d8556d5f7169ad41593f51efc3",
+          "sha256_y": "f6df3574430f47c979537c204685fe37c22ed29b406f7acd933eb6747f7d4d77",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 9,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.009,
+          "sha256_nv12": "5b5eea05d11962a711cd6ae14d037b900fefa8a72a63132b105840bc36035731",
+          "sha256_uv": "d0be3d0061cc682096ff38cb1736a080759527086267f40c8675dfab9dbb9f82",
+          "sha256_y": "b9b040b73882f4e925ca69bb45790564381b1db1676dbd096af30474671b4f1e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 10,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.01,
+          "sha256_nv12": "51b0d7b9531629c7afc400ab5be8375f8954e674091c57d5055aceaf4f37a3ed",
+          "sha256_uv": "589bcf1d72ff69f6f4b73bd16f9b0db147e1538d6e4a420cd0fe930ace9c0335",
+          "sha256_y": "eddcbec4d46f7232ac500fc0a3383eb57c6b6f3562cd486c06ca95ffeb8d142d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 11,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.011,
+          "sha256_nv12": "138359dd863c235e0a5995d443c8f4b219b63b212abc7e180b5bd89087a4152b",
+          "sha256_uv": "5e689dd6c9ec0e76278f9b983b8848a9a531e355fbb4af709ba67564dae457c2",
+          "sha256_y": "77bfcc5a1d0c8a93b1db35b1cb0c4417b7b9eef53e56fc550fc51ca6848f5f37",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 12,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.012,
+          "sha256_nv12": "4c36b8f8c6fa62685b11f249a20f8967b04f3064096c953a6f17189a371606d8",
+          "sha256_uv": "26932546027cfe174ff69828c60524413fdadf793de9da2938d80daf4c0c428f",
+          "sha256_y": "f5fec9283be178ca89ee71cfbc3ee79e862a7e145aa3e9c995092d1c0cc54e86",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 13,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.013,
+          "sha256_nv12": "f39b8d65ce1f9c4288224cdbb9f2b4653bec71639cc9f89a8d740e77059b6ec7",
+          "sha256_uv": "0acd9bea628fb5dc3ec4142f11048d5a1f0258c4aabd3da553a85cbac399b2df",
+          "sha256_y": "89c41d27a62059b7d75a45182ccee2621971ce1a338bcd025609c90b6877dfc4",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 14,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.014,
+          "sha256_nv12": "1e44374cbc07f37f86e99992b65cd54c3a472a7c395d79a64854254d86798289",
+          "sha256_uv": "e33341852851140837e2f0ff0757700990cee14a668832e75754e2c25220f99b",
+          "sha256_y": "7bebbd498d16821405cc4ba2d6fc71b583f78869ae34c429347d379563de4541",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 15,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.015,
+          "sha256_nv12": "7dab4dad2da6fa82256b611c2b65306729b8dcd145ece7b801e32d2627809cea",
+          "sha256_uv": "51f2fce35bff69dd517546e809be3bf74eaaaf5b260cf8e872b6d15f88d64646",
+          "sha256_y": "a9cfce527af368789904afb74edd77bc08b7e552596eaef4efc29e6659655667",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 16,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.016,
+          "sha256_nv12": "6cd9a7cd9c0c2fdd59880c4165f20a2ffce3fecae690185cc36b7e6ee9c7028e",
+          "sha256_uv": "53501a3a67eabc5b37915ccacddd42d86052eee649aa8815617dd4a1b8c97f37",
+          "sha256_y": "b48f2041454f3e4505548f0328447905dc9cecbb41a08d95d54ac870f6ae9b8e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 17,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.017,
+          "sha256_nv12": "1f146a2b89b21512960444a47e823011a845edf00713005b38a46ab936e398b9",
+          "sha256_uv": "73cc4129eebd5409c3ca032d7f4658d482106c7049643a410987956bd182cfba",
+          "sha256_y": "9b32af49f5ef6565bba920c57a631139a3b03f10f65d91d0437b057db80f341b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 18,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.018,
+          "sha256_nv12": "fa3cf713e2213ad2d2456543f35a6260d56b96d00dec2b50092b59de2b969e56",
+          "sha256_uv": "3b4d15e74d15de07f9521a9cc0e6b081889db661ad4acf6076a1eec905edc757",
+          "sha256_y": "bdb59152fefc222893e065fd1275961514076a7f62ea637cdedceb01995930fa",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 19,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.019,
+          "sha256_nv12": "b1f78ab69dbd98fb1276abb6a5decd297caea2d515d30eb0c10c30656223cfe4",
+          "sha256_uv": "3864e00daa27f0144a02cb0d1ccbd524971d37dee7e3fd22a3ae4d2133570ecd",
+          "sha256_y": "c38a409cc789061395b87ebf596114e4bd084affe20bb5f60f7b54f35ae1afeb",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 20,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.02,
+          "sha256_nv12": "cbe220c1a8fe9e77f715193227ae05b8d9d8d41169ab19a8b6d4d23c94e45902",
+          "sha256_uv": "8909d4e025fb28d128abb8be5057f0213fb6494c63df1bf03dc8b4882c1253ad",
+          "sha256_y": "f7e72a760398d275a654910f1e29a505443d341c2ea1c1d4090e3b5219d6ddb5",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 21,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.021,
+          "sha256_nv12": "da97c288199a6e504a23247c17795153a1400829139b7b749b5e41b01432f03a",
+          "sha256_uv": "978300dc376bca4dd631e34002f17398f45b4cb50f9fec187bdd5f3e938dd9b4",
+          "sha256_y": "bed4d271fe517490cbd3256114126545f165ac35b43b33c60f583195b999be33",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 22,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.022,
+          "sha256_nv12": "b844f834b4d123c2d5c02fcb9856b4b21af94f3145f671bb98c9dfbf4409f7bb",
+          "sha256_uv": "b6f495592828c061e0462c7a6b984774bdf49e3ae705c1a4ffd22d969e2fee5d",
+          "sha256_y": "31e6839eedb280e52a7f438398d38b07919e8d40cd8b1241bcabee3638b14ee4",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 23,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.023,
+          "sha256_nv12": "7a50855d042006396a0b104015ce144b945429ce0e9171bcad8aad9402de2402",
+          "sha256_uv": "f44b9a92b62feca0b88e9856e4007f5ae83c398fe4ea01e860a3634668456b4e",
+          "sha256_y": "9235e7c7d88d624b04034d2763bdcb2a78e84a5c8132eeee0c323b6e7675bfa6",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 24,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.024,
+          "sha256_nv12": "e171fb9f67adda6f65379708f86b1d6be8fb5d4285e2f548e6b63a149233f17b",
+          "sha256_uv": "8cfd91d53e31a9f29f0299b91972680c5a58b396d8262e2cbc1824454e2e299b",
+          "sha256_y": "0c48ab4b7d35ac634e74afdce3c40bcd98e76854ff4e881c286b4ab079bae967",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 25,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.025,
+          "sha256_nv12": "05dc17fb1de3262d471e6dc30e16f443e1657e141274f699eeea7054711797e6",
+          "sha256_uv": "894981b3eda7153230d1c79baf1840fa8422b9a67ebd122ea5e4123ddacb20c8",
+          "sha256_y": "901f60de0ad1b345ab168f574e218f3944b245d878bc22aee24461e20ebb0022",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 26,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.026,
+          "sha256_nv12": "9983d2b2441111087a03c5a0cab821cf777634b8c8809d86659f1e334b6d9a14",
+          "sha256_uv": "ba9f2f6e4079cb86bf2f25c9bf749b634eb897ed63166241ac051272de58b766",
+          "sha256_y": "6107458aeae8d2d7f0cd24e1f46e9559482f4be32fc5d81d12619cf2a64ad2f3",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 27,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.027,
+          "sha256_nv12": "9bcfaa4789e056d7416c435d64746b383874ff6b656251ad87d19d57a2d99ec0",
+          "sha256_uv": "77be30a2238464c978df8d25b5aaee685bf79ecb16bcf3c1c845e66544e6f9df",
+          "sha256_y": "8ceb22bc47e6180825aaf1d2bfd5f3418533b77d93a2a1bb33448b7230e0e152",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 28,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.028,
+          "sha256_nv12": "507db9212f3da5b013453aca00970e8999053033afb14781f81d049c57e7bc21",
+          "sha256_uv": "4490143e8ba6cc2585eeda8e00e2ab67695b70e5cb14a871beb8cc239cb48521",
+          "sha256_y": "a451c53e6383aca731b492d92da36b3187d741a24012d11a5264f9ea4820a9c7",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 29,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.029,
+          "sha256_nv12": "6270584451c9d7a7d57ecca5df67bb00c89c37cc6512949d5701d7e4fcd286c6",
+          "sha256_uv": "a06657bada45d6615ab685c3405261f19a3e218e1d42bb2b0af3063703ef05fc",
+          "sha256_y": "83d4063483c02dcd40b607baf7b2e2ed0981cb6d4d193ea5376fb0180b9ae920",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 30,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.03,
+          "sha256_nv12": "c001669b252ca2e330cbbfcc6a1247769e9b72789f873c9f1d3b6d598302a558",
+          "sha256_uv": "4711c4894e4838be629e3d1eed5e7a2da72e306ed9b23d45539686374887fdc6",
+          "sha256_y": "9977c5dd9bc766e6c57903504020b0814d8bbdb9127e26a5a37959328c48d2f6",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 31,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.031,
+          "sha256_nv12": "e921ab601fde1a452e610e19a70a8cb93d2009d497c61db20db1b3cd6b35f6d6",
+          "sha256_uv": "914575ca3c4194c48da2cc8ddb243afd5d6e18d0df7762634c8339fdd177ac5e",
+          "sha256_y": "3a2df846d80652b349191ac20a775c9a361d4fabe79580599f7d361cd995b827",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 32,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.032,
+          "sha256_nv12": "05e0ac265066de9957b7fc83f1543075ee3a18d21c93f6a419998327e2b5094b",
+          "sha256_uv": "a3f2f0c5a9114a6d518715d754d19ae05aa84f52a7b942661940b39d05a13a8d",
+          "sha256_y": "89c94e8190b332c56fe36ae834101e93caf86d42c0e37e62f56063e4b5c5badf",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 33,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.033,
+          "sha256_nv12": "3bc1e9a09c5a9cd3e5fa5640a99032bde1d876fed38a5efc7db9d0cf8331e6bf",
+          "sha256_uv": "4601475dc9e11f02d50dcf0ab41838e5d1925941f0717a0407af5f98242fc566",
+          "sha256_y": "bd6b71ee77b735d5b2277526becf45ff89da49ed746b35bc431c489c55cfd2a2",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 34,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.034,
+          "sha256_nv12": "7d69d43e2cb81426a37dabe97c171a11d7fde9bafa0d664d743734ea83e05a64",
+          "sha256_uv": "2c94983fbecbce0f1d188b0fa538cf715d1f80d9d9fc3a49f950c3caf7e54ca5",
+          "sha256_y": "0822109f0a456feaec7087328f60daff4644b892620137b2f3cc2f3f68bda789",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 35,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.035,
+          "sha256_nv12": "f0756ed2b5ca94abcb8d970ecc71dd82ced82da682e8f9a435be4958cdaf17f4",
+          "sha256_uv": "7b2bb6406bf1c39907833cc98758b7847b53790969145dc4410bbde674e29a41",
+          "sha256_y": "c353ddf5e1100fc74276d0ad5b356446ca78b94dd80aac37913d35658918ab56",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 36,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.036,
+          "sha256_nv12": "de53ed47d445ee9f88884cc39960c093273bd87aed687cca1aa37d1d238c59bf",
+          "sha256_uv": "3e1a1b1fd88c60a297b9de32d25c9bb5b1f6ec84b106a5139b290b18e7006a83",
+          "sha256_y": "7019c504fefde885355e59c3b3878006ed094417e8c5aba86619d2b80bede917",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 37,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.037,
+          "sha256_nv12": "957c6ae92afd440355708861e9d22cd1e75e49e5b2ce89552ec9afe78dc3f539",
+          "sha256_uv": "3d0342ca1481dda34b02fc42fe32707479a2df9b49bbc9063fd458c7ef43ce84",
+          "sha256_y": "7ec29de6b7be032904729683a40bb2fbf3438f91ea8324aa576f42b00a0d1dc5",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 38,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.038,
+          "sha256_nv12": "aa15a2ffe7e2a4de8e6938ccbf65e7d48e1df3029e7169f1c1fe9580578263e8",
+          "sha256_uv": "025eca5f2f59032bd5c70e6d08cc1c17a7b53edc19e010b804dea22de811a2a1",
+          "sha256_y": "deedbc3440448f08bb8a5599db0b7374524918053b07a1dd216a869d4ab2321b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 39,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.039,
+          "sha256_nv12": "067ab448796e2fe4dc42dd2662a20892be468bd78384f4437d75b8ae8be9d911",
+          "sha256_uv": "00ccb16dc63edefe2f52c60f6d4cf5e759d5b82fe4c828f75e4afb0dfd73521f",
+          "sha256_y": "6d65826f16f3a29a595e51eb12afd9ad8305569828e9301141172a4538746095",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 40,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.04,
+          "sha256_nv12": "acb5cf8ba78aaf0f375130501e61f7f28ef7ee1601766e721b42cd6830b705a1",
+          "sha256_uv": "649e92a7d1a24aeceb47158d1c330fac53cc160ec1c6e7c51aca339537f2dae4",
+          "sha256_y": "bdbe9150244fefc0f239809fb4b27c5465959c5480229ccc7e90133e491c2b9e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 41,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.041,
+          "sha256_nv12": "c26fe470940430de72b2d8bebba85dd3d4f11d6ee2437e10b1169987530e59de",
+          "sha256_uv": "0eb1ce62fd41cb632db4043e8096cc06fb2abadbb48cb5df3a8750a315ba8412",
+          "sha256_y": "21e723f9edaaf08dfc7e3db5a660ce2ff65565f4301bfe6b3294153bb8ddd4f1",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 42,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.042,
+          "sha256_nv12": "002dcb5b95534302542f88b2383d965c873747c8aa7cc4689760d4be040af0b5",
+          "sha256_uv": "4aa5cc79e093095e989eec63be2a5be4c97fe5d228fd28fe69af39e79f35eac6",
+          "sha256_y": "636bb263d43158ddc33750b447d7ff7f78a98c6c142e6b75c79a8267892d0201",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 43,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.043,
+          "sha256_nv12": "43594e40473b67a50aa7eab5a528f254e67f3c60e60e42dba9e1ffe03c37215b",
+          "sha256_uv": "725d0d7973131f600d1542b3706e0b24bc269e2a8badc23a7e981f1e2c709952",
+          "sha256_y": "b84934dfe135a0742a5588d0e2e7a06e13e067536807f5838000a3c494654d3b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 44,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.044,
+          "sha256_nv12": "97f8795a3387faff00ee1aedd982b591a3d8d73fd20be7d056b23774443d74b1",
+          "sha256_uv": "ce3e3b7f36a8ba26b79a8c6bb151cdf6b0f9bbf750f4277c95485787d6399a92",
+          "sha256_y": "336e3d2cef279e665ea9a97786bcfddb58e3323bed231993bbc4762822579975",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 45,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.045,
+          "sha256_nv12": "dfa69e7da753629aa5f69074b236fc1b55753f55b3f459828b2c8a524532e5ce",
+          "sha256_uv": "670500816ddc0827547bd3de7c5cf7dd899867d0f5cec0267a99b40e597ede78",
+          "sha256_y": "8b9fba5e9ac66a51169d3afc3eb6da8b30ec3d0539138e8a126051fb3f9c213a",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 46,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.046,
+          "sha256_nv12": "35113546d34fb1dfa8f50d09f775fb25c206286590f78a245d857f2817e989a4",
+          "sha256_uv": "7d2e878538aaa8d1ee62a25bcbbe18f24da8d97e19531fd10dcb7a9405d6fb1b",
+          "sha256_y": "96b4e248817ab3aeaa66c42e0dcc1c55a557e961bd5fe7f76b93db3554eb794b",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 47,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.047,
+          "sha256_nv12": "f19c44850dc5cdb6096a192486ebfe1b5ee2981f31bfa8ccedeef672f9497143",
+          "sha256_uv": "4bd0c518e7e99e9a16d17ea6d5c531ac8fd7c95ae9e67c5f1046fc7ca61d5650",
+          "sha256_y": "ff750fd8f1d4c727110f2a7d0bd0623b59fe910e68e78b7a4110e612439d08f5",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 48,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.048,
+          "sha256_nv12": "dba2836e4feb51d2beeb01ca7ea29423feb9bee67d622a1fc1bec76172b6c32d",
+          "sha256_uv": "f822b668858edb5714709cc696181a99f32b09c438dd2818e0eb893eacaf7226",
+          "sha256_y": "1508d1213dc51f8e59b4c8e1cee0e9b8696be3bab1cabd122d1e6c5752abb662",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 49,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.049,
+          "sha256_nv12": "31af974c862d839bb693918998ddf2cf8bc1bdf06d6e7cbd6bbc866266911aaa",
+          "sha256_uv": "9623211c2fd09c772968fef8d7e62efaaf74253b1299eee1c142dc8f6502b87e",
+          "sha256_y": "319bbba3f91457dc7ba604d19d21f1f7539f127a909e052cac427540723d3946",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 50,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.05,
+          "sha256_nv12": "d9f1a4a5d3a4f8500f7c0f1f049e9e476a66f0f7ee0baa053eda9cab90f130b5",
+          "sha256_uv": "5b5a98120bad857eae2f6ca030a64cf60b59d6306e75e52b1cd59e63e931dece",
+          "sha256_y": "e488ac3fc47f5b670e363d8c6925a914eafe8c1b54be481cc18738bbd67319ef",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 51,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.051,
+          "sha256_nv12": "6b09798ed761a971acdc9c73bfe7960d9df6484f03c9776d04f8bd8256bef0e4",
+          "sha256_uv": "402d9c7b72b8a5c871217dea09958a16e255a1d46b7b47c592adfd1f1b793158",
+          "sha256_y": "1d9b5b1c9a64b1aeb35a5bca3d188fe4ccdc5c3bcadb376f37945626ca9abceb",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 52,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.052,
+          "sha256_nv12": "ad7c16079d6ccc127be0ab30fc707161c915a47e001781e8f434dad2be9e2c86",
+          "sha256_uv": "c5a58f33b0b9bbcb03aa359d85c464c60aea73f71c07acd1222a67b4dc470b11",
+          "sha256_y": "53632ea6b4c01c021ffffea0db6e8fc61668086e9f75d11a196ec287da4ed313",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 53,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.053,
+          "sha256_nv12": "b9c5c07c54fbbcdeca8a6db2f447ca523ae2802e85c9f7d068bf0d3b0cb135cd",
+          "sha256_uv": "3c1f4839b932d0767f2146fdcbf9dfffb003bb55dec7f53b72f42fcf0af53de1",
+          "sha256_y": "799ea9075cf7bb9fe09b573ae5306201bdda99a9c5596acf60691a857f7ccaa2",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 54,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.054,
+          "sha256_nv12": "5d749087857bdbf255027c2514e6af35271fdb3490dca5b068c47074d2582f61",
+          "sha256_uv": "facb0cef8f4cd340cbf6c0894402d7e7332edc2b4034626867eb0f91e3529c9e",
+          "sha256_y": "540ff60e67d465360547e286f85d1576a35b0ac7201b8607a0c6cfa8a28c91b2",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 55,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.055,
+          "sha256_nv12": "9abeaf3f5fd5dcc2a876d62817dc5b0e1eb3f68c5170ee967fa7ed56396d56a9",
+          "sha256_uv": "8992d3671a66d47c10bbcd35a03301d4a34a6a4975c9ab89a8ce0c402068c502",
+          "sha256_y": "4ffb3714b72aef48310368c9ccf142c246708e9a9202f6c0c11323849054cd35",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 56,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.056,
+          "sha256_nv12": "c669811ab94881a816c5e1ba76321ecd0b9bce7d76e770043beba0322df31c1c",
+          "sha256_uv": "919746db87534bd685c5fe47a22717530d18d936012e71596bede3a484e7ef21",
+          "sha256_y": "ae6b32e7cbba8783c66f60b9654d4be8818e632cfe77c124c84e2ad96c4f740d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 57,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.057,
+          "sha256_nv12": "1b8c914ef52e8db2c5a95279dd1b052940b65d9e9a0238d6a0f1922eeaf859ad",
+          "sha256_uv": "1bc96a0fd60b1325be61194039d076795e52b131618bff461f6be922703314a9",
+          "sha256_y": "94c208ef9df2ccca1df9157323687797d5fc4ad02058b058ee9b2e4f842ae00e",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 58,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.058,
+          "sha256_nv12": "0b8d430ce3639bc53af4608c2c16bf6812632214af71b7dffacc360411686b17",
+          "sha256_uv": "58dacdbe81ff2d0a0164c444f1c4a225376445d4f9c6115c6bebef6b83707f30",
+          "sha256_y": "c64185f3aba129849354d8f7aaaddcf6916eb9eb209c7b88c602416b181c673d",
+          "width": 1920
+        },
+        {
+          "active_bytes_per_row": [
+            1920,
+            1920
+          ],
+          "bytes_per_row": [
+            1920,
+            1920
+          ],
+          "height": 1080,
+          "index": 59,
+          "plane_height": [
+            1080,
+            540
+          ],
+          "plane_width": [
+            1920,
+            960
+          ],
+          "pts": 0.059,
+          "sha256_nv12": "6bdb217b884300fc6aec848edae5a5d4b0e0ae80220d62361b92b0795e90ddb7",
+          "sha256_uv": "383e20b964dee653a1fb8fb9d286530dac21f3226ec3d603433da3a227a793bb",
+          "sha256_y": "2b1a28a6406a604112c46d761ae1e5a749cbc5c100c82dbf71359d66046042c4",
+          "width": 1920
+        }
+      ],
+      "role": "host_vt_repeatability_only"
+    },
+    {
+      "name": "sample_main_128x96_6f",
+      "file": "samples/sample_main_128x96_6f.h265",
+      "origin": "copied_p1.2_normal_sample",
+      "bytes": 5744,
+      "sha256": "27a65c307162dbc7469069ff7091d09e473daeb7f8cc0bca4a0496692d0e7253",
+      "width": 128,
+      "height": 96,
+      "fps": null,
+      "frames_requested": 6,
+      "annexb_nal_count": 9,
+      "param_set_count": 3,
+      "au_count": 6,
+      "frames_decoded": 6,
+      "decode_error_count": 0,
+      "decoder": "VideoToolbox VTDecompressionSession (host macOS, no device)",
+      "pixel_format": "420v (kCVPixelFormatType_420YpCbCr8BiPlanarVideoRange), NV12 2-plane",
+      "hash_scope": "SHA-256 over active pixel rows only (Y rows then UV rows for sha256_nv12); padding/stride excluded",
+      "frames": [
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 0,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0,
+          "sha256_nv12": "f95cdee24b346018ec8c5eb843746828f08cddee1482383cdb5e83f44c47ad67",
+          "sha256_uv": "6054ef35dbc98557954380c6e97493f5caec227f1b913cb3b4662e112cdfa912",
+          "sha256_y": "c78bddac22d592e8745dd1773b4994606a77098c79f2036e87dc43d020ac5351",
+          "width": 128
+        },
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 1,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0.001,
+          "sha256_nv12": "c808328ee24a0219103cf2f984981e209e90badca030acbc30580868976439a2",
+          "sha256_uv": "0bf96ee44b1c1f8b8040120cc22c0d849c235ac02f21d1a18aac9ae7c9520b8c",
+          "sha256_y": "c9aa3e068a98e25d21c5ea170de89c747c2730ffb606a24754f99ad539dafb17",
+          "width": 128
+        },
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 2,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0.002,
+          "sha256_nv12": "d7afc7c5e7e31bd2fcb5003fbca75cc9ef6434116957aa18a68703b866338b2d",
+          "sha256_uv": "db150a167516c4f7f3c23f7103912f3fbd2e3ac0ca8910497faa0e2ba67d56d2",
+          "sha256_y": "0b2393abed0b838cbbea9255b6fc7f1516495044060f334f76d0a4a289c37d8d",
+          "width": 128
+        },
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 3,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0.003,
+          "sha256_nv12": "2ee14c81e104169a8fff4a11faea0f87995463d855faf2ef65402dac2667821e",
+          "sha256_uv": "ae541cd60d63d3e8bf545a346b09363ed17caee3da649fee2712a72980e574c4",
+          "sha256_y": "12a6ddec376b236747261e8b086a81db23ec2f784a36957ea5f0a4eaaca37f1e",
+          "width": 128
+        },
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 4,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0.004,
+          "sha256_nv12": "402aaa3d6e9a313332e0a720eca1f00a8cfacccf9da4f7b428327fe391e3e272",
+          "sha256_uv": "7ddb8cc64f361b9ac3ca06d08f5386626eb45016ce202df89f2a41ae2df63500",
+          "sha256_y": "72fe506f81fc5ddaabdce5b4de8bd7b2e2668c9ddb298c3d7abde45b4a8bdef5",
+          "width": 128
+        },
+        {
+          "active_bytes_per_row": [
+            128,
+            128
+          ],
+          "bytes_per_row": [
+            128,
+            128
+          ],
+          "height": 96,
+          "index": 5,
+          "plane_height": [
+            96,
+            48
+          ],
+          "plane_width": [
+            128,
+            64
+          ],
+          "pts": 0.005,
+          "sha256_nv12": "a71078d9155c1fc6f7b9a78643c99e8d619266f62fcded76b0e98fbaad686ca5",
+          "sha256_uv": "bac81d8d8a677f373371e3f9e31848d1211d401a06181653bf2f10a06c7d8575",
+          "sha256_y": "f6bea722985d5d5a5cb89130564dba3b14aea46e1fbf61cc6156719d12a347e7",
+          "width": 128
+        }
+      ],
+      "role": "host_vt_repeatability_only"
+    }
+  ],
+  "license": "MIT",
+  "title": "Host macOS VideoToolbox repeatability baseline — NOT an independent software reference; NOT a bit-exact (M3) baseline; NOT hardware evidence",
+  "baseline_kind": "HOST_VT_REPEATABILITY_ONLY",
+  "is_independent_software_reference": false,
+  "is_bit_exact_m3_reference": false,
+  "deprecated_name_note": "Filename tests/integration/reference_frames.json is kept only for historical links; content is a same-host VideoToolbox repeatability baseline. Independent software baseline: tests/integration/independent_ffmpeg_reference.json.",
+  "frame_order_note": "VT frames are sorted by callback PTS where input PTS=AU index (coded order) for Annex-B AUs; for streams with B-frames (sample_main_128x96_6f) this is NOT presentation order. FFmpeg native decoder output matches pixel content exactly as a multiset (see independent_ffmpeg_reference.json vt_repeatability_cross_check)."
+}

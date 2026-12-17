@@ -1,0 +1,117 @@
+{
+  "schema": "p2-kg0-cinedummy-offline-compile/v1",
+  "generated_utc": "2026-12-16T20:52:26Z",
+  "tool": "tools/check_cine_dummy_offline.py",
+  "evidence_grade": "VERIFIED_LOCAL (offline compile-only object in /tmp; symbol names checked against local kernelcache symtab)",
+  "status": "COMPILE_ONLY_OBJECT_SYMBOL_NAMES_CLOSED",
+  "scope_boundaries": {
+    "not_a_driver": true,
+    "not_loadable": true,
+    "not_linked": true,
+    "no_bundle_created": true,
+    "no_signing": true,
+    "no_injection": true,
+    "no_full_xnu_headers": true,
+    "object_kept_only_in_tmp": true,
+    "object_inside_p2": false
+  },
+  "source": {
+    "path": "kext_stub/cine_dummy_offline.c",
+    "sha256": "6621cd917690ce8ca4ac43fd9dfec5722ad9d2d7a5edd1421ad2086294af3ad2",
+    "bytes": 2692
+  },
+  "toolchain": {
+    "clang": "/usr/bin/clang",
+    "target": "arm64-apple-ios10.3",
+    "flags": "-mkernel -ffreestanding -fno-builtin -fno-exceptions -fno-rtti -fno-stack-protector"
+  },
+  "object": {
+    "path": "/private/tmp/cine_hevc_p2/kg0_cinedummy/CineDummyOffline.o",
+    "bytes": 1504,
+    "sha256": "b42b62e9866d14dacf2e300f88dc2e8fd36e026057bac78e275493acf0f89656",
+    "macho_summary": {
+      "magic": "0xfeedfacf",
+      "cputype": "0x100000c",
+      "cpusubtype": "0x0",
+      "filetype": 1,
+      "filetype_name": "MH_OBJECT",
+      "ncmds": 4,
+      "sizeofcmds": 352,
+      "flags": "0x2000",
+      "load_commands": [
+        {
+          "cmd": "0x19",
+          "cmdsize": 232
+        },
+        {
+          "cmd": "0x25",
+          "cmdsize": 16
+        },
+        {
+          "cmd": "0x2",
+          "cmdsize": 24
+        },
+        {
+          "cmd": "0xb",
+          "cmdsize": 80
+        }
+      ],
+      "has_dylib_or_signature": false
+    },
+    "defined_external_symbols": [
+      "_cine_dummy_port_probe",
+      "_cine_dummy_power_probe",
+      "_cine_dummy_symbol_probe"
+    ]
+  },
+  "kernelcache": {
+    "path": "/tmp/cine_hevc_diff/ios10/kernelcache_decoded.bin",
+    "size": 28491776,
+    "sha256": "50fef3c9767a0fd60085bd0a169611c147247f25efbb023b80beadd1b22a7c8e",
+    "symbol_count": 4522,
+    "matches_documented_baseline": true
+  },
+  "undefined_symbols": {
+    "resolved": [
+      {
+        "symbol": "__ZN12IODMACommand15genIOVMSegmentsEPyPvPj",
+        "kernel_address": "0xfffffff0074d72b0"
+      },
+      {
+        "symbol": "__ZN12IOUserClient17sendAsyncResult64EPyiS0_j",
+        "kernel_address": "0xfffffff0074fc12c"
+      },
+      {
+        "symbol": "__ZN12IOUserClient21copyClientEntitlementEP4taskPKc",
+        "kernel_address": "0xfffffff0074fb89c"
+      },
+      {
+        "symbol": "__ZN12IOUserClient23releaseNotificationPortEP8ipc_port",
+        "kernel_address": "0xfffffff0074fbd8c"
+      },
+      {
+        "symbol": "__ZN18IOMemoryDescriptor11withOptionsEPvjjP4taskjP8IOMapper",
+        "kernel_address": "0xfffffff0074e5d04"
+      },
+      {
+        "symbol": "__ZN9IOService18changePowerStateToEm",
+        "kernel_address": "0xfffffff0074c5654"
+      },
+      {
+        "symbol": "__ZN9IOService22changePowerStateToPrivEm",
+        "kernel_address": "0xfffffff0074c56f0"
+      }
+    ],
+    "unresolved": [],
+    "total": 7,
+    "unresolved_count": 0
+  },
+  "conclusion": "Offline clang accepted arm64 kernel-mode compile flags and produced only an unlinked MH_OBJECT under /tmp; every external symbol name referenced by the stub exists in the local 14G60 kernelcache symbol table (0 unresolved names). This does not prove a real XNU kernel extension compiles, resolves layout/vtable ABI, links, signs, packages, or loads; full XNU headers/kext link/sign/injection remain BLOCKED and separate.",
+  "remaining_caveats": [
+    "Stub uses local declarations, not full xnu-3789.70.16 headers; real IOKit C++ class layout/ABI not checked.",
+    "No linker was run, so relocation overflow/veneer/kext link closure is not tested.",
+    "Object is intentionally kept under /tmp and is not a loadable artifact; no device or boot action was taken.",
+    "KG0 still needs owner signoff/ownership decision, v0.2 freeze/implementation, and KG1 independent-device validation."
+  ],
+  "tool_sha256": "0bcafe5110a64b8281623d163568019e953a50d0bf0e14dab9625aac522dd978"
+}

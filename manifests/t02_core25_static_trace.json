@@ -1,0 +1,1667 @@
+{
+  "schema": "p2-t02-core25-static-trace/v1",
+  "generated_utc": "2026-12-16T20:52:25Z",
+  "tool": "tools/t02_core25_trace.py",
+  "tool_sha256": "a362163712a8fb1b6a4bc8c3f96534f18c1d4e0d356924eb9ebb7fe00da71c2b",
+  "evidence_grade": "VERIFIED_LOCAL_STATIC (direct instruction scan of both local binaries); runtime_unverified",
+  "inputs": {
+    "ios11_0_concat": {
+      "path": "inputs/AppleD5500.concat.bin (iOS 11.0; not included)",
+      "size": 447024,
+      "sha256": "cc6578b0cc21591b695ef85197c12e0a594f45127478eaae95cf65e16d285fc4",
+      "matches_documented_baseline": true,
+      "rebuilt_temp_image": "/private/tmp/cine_hevc_p2/t02_core25/t02_ios11_0.synth",
+      "temp_disassembly": "/private/tmp/cine_hevc_p2/t02_core25/t02_ios11_0.disasm.txt"
+    },
+    "ios11_4_1_disasm": {
+      "path": "inputs/ios11_kext_full.disasm.txt (iOS 11.4.1; not included)",
+      "sha256": "ef9213d79944fb4a4b704298971d8d5186018e91915a91b3ea6db8d23141da1a"
+    }
+  },
+  "core_object": {
+    "field": "[apple_d5500+0x2e58] points to core object",
+    "message_condition": "[core+0x25] != 0 adds one message word (6 vs 7) and enables f34=[subcmd+0x34] (x23 subcmd object) at sp+0xc0",
+    "core25_initialization": "constructor zero-init only (see stores_to_0x25 classifications)"
+  },
+  "ios11_0": {
+    "label": "iOS 11.0 15A372",
+    "n_insns": 64861,
+    "accesses_0x25": [
+      {
+        "addr": "0xfffffff00680e8dc",
+        "insn": "ldrb\tw9, [x9, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00680e95c",
+        "insn": "ldrb\tw9, [x9, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00680e9f4",
+        "insn": "ldrb\tw8, [x0, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00680ea0c",
+        "insn": "ldrb\tw8, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00680ea84",
+        "insn": "ldrb\tw8, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006819ccc",
+        "insn": "strb\twzr, [x19, #0x25]",
+        "kind": "store"
+      },
+      {
+        "addr": "0xfffffff00681a4ec",
+        "insn": "ldrb\tw9, [x19, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00683cc9c",
+        "insn": "strb\tw8, [x20, #0x25]",
+        "kind": "store"
+      },
+      {
+        "addr": "0xfffffff006840908",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006840964",
+        "insn": "ldrb\tw10, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006840ddc",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006840e08",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      }
+    ],
+    "core_pointer_loads_and_reads": [
+      {
+        "core_load_addr": "0xfffffff00680e8d8",
+        "core_load_insn": "ldr\tx9, [x20, #0x2e58]",
+        "ldrb_addr": "0xfffffff00680e8dc",
+        "ldrb_insn": "ldrb\tw9, [x9, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff00680e8dc",
+            "insn": "ldrb\tw9, [x9, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00680e8e0",
+            "insn": "cmp\tw9, #0x0"
+          },
+          {
+            "addr": "0xfffffff00680e8e4",
+            "insn": "orr\tw9, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff00680e8e8",
+            "insn": "cinc\tw9, w9, ne"
+          },
+          {
+            "addr": "0xfffffff00680e8ec",
+            "insn": "ldr\tw10, [x20, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff00680e8f0",
+            "insn": "and\tw11, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff00680e8f4",
+            "insn": "bfi\tw11, w10, #4, #28"
+          },
+          {
+            "addr": "0xfffffff00680e8f8",
+            "insn": "add\tw10, w11, w21"
+          },
+          {
+            "addr": "0xfffffff00680e8fc",
+            "insn": "str\tw10, [x22]"
+          },
+          {
+            "addr": "0xfffffff00680e900",
+            "insn": "ldr\tx11, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff00680e904",
+            "insn": "strh\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff00680e908",
+            "insn": "ldrb\tw10, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff00680e90c",
+            "insn": "and\tw10, w10, #0x80"
+          },
+          {
+            "addr": "0xfffffff00680e910",
+            "insn": "orr\tw9, w10, w9"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff00680e958",
+        "core_load_insn": "ldr\tx9, [x20, #0x2e58]",
+        "ldrb_addr": "0xfffffff00680e95c",
+        "ldrb_insn": "ldrb\tw9, [x9, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff00680e95c",
+            "insn": "ldrb\tw9, [x9, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00680e960",
+            "insn": "cmp\tw9, #0x0"
+          },
+          {
+            "addr": "0xfffffff00680e964",
+            "insn": "orr\tw9, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff00680e968",
+            "insn": "cinc\tw9, w9, ne"
+          },
+          {
+            "addr": "0xfffffff00680e96c",
+            "insn": "ldr\tw10, [x20, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff00680e970",
+            "insn": "and\tw11, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff00680e974",
+            "insn": "bfi\tw11, w10, #4, #28"
+          },
+          {
+            "addr": "0xfffffff00680e978",
+            "insn": "add\tw10, w11, w21"
+          },
+          {
+            "addr": "0xfffffff00680e97c",
+            "insn": "str\tw10, [x22]"
+          },
+          {
+            "addr": "0xfffffff00680e980",
+            "insn": "ldr\tx11, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff00680e984",
+            "insn": "strh\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff00680e988",
+            "insn": "ldrb\tw10, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff00680e98c",
+            "insn": "and\tw10, w10, #0x80"
+          },
+          {
+            "addr": "0xfffffff00680e990",
+            "insn": "orr\tw9, w10, w9"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff00680e9f0",
+        "core_load_insn": "ldr\tx0, [x20, #0x2e58]",
+        "ldrb_addr": "0xfffffff00680e9f4",
+        "ldrb_insn": "ldrb\tw8, [x0, #0x25]",
+        "subtype": "conditional_f34_w6_write (subcmd+0x34 -> sp+0xc0)",
+        "window": [
+          {
+            "addr": "0xfffffff00680e9f4",
+            "insn": "ldrb\tw8, [x0, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00680e9f8",
+            "insn": "cbz\tw8, 0xfffffff00680eb48"
+          },
+          {
+            "addr": "0xfffffff00680e9fc",
+            "insn": "ldr\tw8, [x23, #0x34]"
+          },
+          {
+            "addr": "0xfffffff00680ea00",
+            "insn": "str\tw8, [sp, #0xc0]"
+          },
+          {
+            "addr": "0xfffffff00680ea04",
+            "insn": "b\t0xfffffff00680eb48"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff00680ea08",
+        "core_load_insn": "ldr\tx8, [x20, #0x2e58]",
+        "ldrb_addr": "0xfffffff00680ea0c",
+        "ldrb_insn": "ldrb\tw8, [x8, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff00680ea0c",
+            "insn": "ldrb\tw8, [x8, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00680ea10",
+            "insn": "cmp\tw8, #0x0"
+          },
+          {
+            "addr": "0xfffffff00680ea14",
+            "insn": "orr\tw8, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff00680ea18",
+            "insn": "cinc\tw8, w8, ne"
+          },
+          {
+            "addr": "0xfffffff00680ea1c",
+            "insn": "ldr\tw9, [x20, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff00680ea20",
+            "insn": "and\tw10, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff00680ea24",
+            "insn": "bfi\tw10, w9, #4, #28"
+          },
+          {
+            "addr": "0xfffffff00680ea28",
+            "insn": "add\tw9, w10, w21"
+          },
+          {
+            "addr": "0xfffffff00680ea2c",
+            "insn": "str\tw9, [x22]"
+          },
+          {
+            "addr": "0xfffffff00680ea30",
+            "insn": "ldr\tx10, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff00680ea34",
+            "insn": "strh\tw9, [x10]"
+          },
+          {
+            "addr": "0xfffffff00680ea38",
+            "insn": "ldrb\tw9, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff00680ea3c",
+            "insn": "and\tw9, w9, #0x80"
+          },
+          {
+            "addr": "0xfffffff00680ea40",
+            "insn": "orr\tw8, w9, w8"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff00680ea80",
+        "core_load_insn": "ldr\tx8, [x20, #0x2e58]",
+        "ldrb_addr": "0xfffffff00680ea84",
+        "ldrb_insn": "ldrb\tw8, [x8, #0x25]",
+        "subtype": "conditional_f34_w6_write (subcmd+0x34 -> sp+0xc0)",
+        "window": [
+          {
+            "addr": "0xfffffff00680ea84",
+            "insn": "ldrb\tw8, [x8, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00680ea88",
+            "insn": "cbz\tw8, 0xfffffff00680ea94"
+          },
+          {
+            "addr": "0xfffffff00680ea8c",
+            "insn": "ldr\tw8, [x23, #0x34]"
+          },
+          {
+            "addr": "0xfffffff00680ea90",
+            "insn": "str\tw8, [sp, #0xc0]"
+          },
+          {
+            "addr": "0xfffffff00680ea94",
+            "insn": "ldr\tw8, [x20, #0x2390]"
+          },
+          {
+            "addr": "0xfffffff00680ea98",
+            "insn": "cbz\tw8, 0xfffffff00680eac4"
+          },
+          {
+            "addr": "0xfffffff00680ea9c",
+            "insn": "adrp\tx8, 3799 ; 0xfffffff0076e5000"
+          },
+          {
+            "addr": "0xfffffff00680eaa0",
+            "insn": "ldr\tx8, [x8, #0x118]"
+          },
+          {
+            "addr": "0xfffffff00680eaa4",
+            "insn": "adrp\tx9, 3796 ; 0xfffffff0076e2000"
+          },
+          {
+            "addr": "0xfffffff00680eaa8",
+            "insn": "ldrb\tw9, [x9, #0x400]"
+          },
+          {
+            "addr": "0xfffffff00680eaac",
+            "insn": "cmp\tw9, #0x2"
+          },
+          {
+            "addr": "0xfffffff00680eab0",
+            "insn": "b.ne\t0xfffffff00680eabc"
+          },
+          {
+            "addr": "0xfffffff00680eab4",
+            "insn": "orr\tw9, wzr, #0xf0000"
+          },
+          {
+            "addr": "0xfffffff00680eab8",
+            "insn": "b\t0xfffffff00680eac0"
+          }
+        ]
+      }
+    ],
+    "stores_to_0x25": [
+      {
+        "addr": "0xfffffff006819ccc",
+        "insn": "strb\twzr, [x19, #0x25]",
+        "classification": "constructor_zero_init",
+        "context": [
+          {
+            "addr": "0xfffffff006819c9c",
+            "insn": "add\tx8, x8, #0x10"
+          },
+          {
+            "addr": "0xfffffff006819ca0",
+            "insn": "str\tx8, [x19]"
+          },
+          {
+            "addr": "0xfffffff006819ca4",
+            "insn": "strb\twzr, [x19, #0xb8]"
+          },
+          {
+            "addr": "0xfffffff006819ca8",
+            "insn": "str\txzr, [x19, #0x28]"
+          },
+          {
+            "addr": "0xfffffff006819cac",
+            "insn": "strb\twzr, [x19, #0x75]"
+          },
+          {
+            "addr": "0xfffffff006819cb0",
+            "insn": "adrp\tx8, -2655 ; 0xfffffff005dba000"
+          },
+          {
+            "addr": "0xfffffff006819cb4",
+            "insn": "ldr\td0, [x8, #0x470]"
+          },
+          {
+            "addr": "0xfffffff006819cb8",
+            "insn": "str\td0, [x19, #0x88]"
+          },
+          {
+            "addr": "0xfffffff006819cbc",
+            "insn": "movi\td0, #0000000000000000"
+          },
+          {
+            "addr": "0xfffffff006819cc0",
+            "insn": "adrp\tx8, -2655 ; 0xfffffff005dba000"
+          },
+          {
+            "addr": "0xfffffff006819cc4",
+            "insn": "ldr\td1, [x8, #0x478]"
+          },
+          {
+            "addr": "0xfffffff006819cc8",
+            "insn": "stp\td0, d1, [x19, #0x78]"
+          }
+        ]
+      },
+      {
+        "addr": "0xfffffff00683cc9c",
+        "insn": "strb\tw8, [x20, #0x25]",
+        "classification": "unrelated_object_overwrite_heuristic_not_core (memset 0x34 + field copy; alias not proven)",
+        "context": [
+          {
+            "addr": "0xfffffff00683cc6c",
+            "insn": "strb\tw8, [x20, #0x1e]"
+          },
+          {
+            "addr": "0xfffffff00683cc70",
+            "insn": "ldrb\tw8, [x19, #0xde]"
+          },
+          {
+            "addr": "0xfffffff00683cc74",
+            "insn": "strb\tw8, [x20, #0x20]"
+          },
+          {
+            "addr": "0xfffffff00683cc78",
+            "insn": "ldrb\tw8, [x19, #0xdf]"
+          },
+          {
+            "addr": "0xfffffff00683cc7c",
+            "insn": "strb\tw8, [x20, #0x21]"
+          },
+          {
+            "addr": "0xfffffff00683cc80",
+            "insn": "ldrb\tw8, [x19, #0xd0]"
+          },
+          {
+            "addr": "0xfffffff00683cc84",
+            "insn": "strb\tw8, [x20, #0x1f]"
+          },
+          {
+            "addr": "0xfffffff00683cc88",
+            "insn": "ldrh\tw8, [x19, #0xba]"
+          },
+          {
+            "addr": "0xfffffff00683cc8c",
+            "insn": "strh\tw8, [x20, #0x22]"
+          },
+          {
+            "addr": "0xfffffff00683cc90",
+            "insn": "ldrb\tw8, [x19, #0xbc]"
+          },
+          {
+            "addr": "0xfffffff00683cc94",
+            "insn": "strb\tw8, [x20, #0x24]"
+          },
+          {
+            "addr": "0xfffffff00683cc98",
+            "insn": "ldrb\tw8, [x19, #0xd9]"
+          }
+        ]
+      }
+    ],
+    "core_allocation_sites": [
+      {
+        "str_addr": "0xfffffff00680cc70",
+        "str_insn": "str\tx0, [x19, #0x2e58]",
+        "constructor_call": "0xfffffff006819fb0",
+        "preceding": [
+          {
+            "addr": "0xfffffff00680cc64",
+            "insn": "bl\t0xfffffff00684bb98"
+          },
+          {
+            "addr": "0xfffffff00680cc68",
+            "insn": "mov\tx1, x19"
+          },
+          {
+            "addr": "0xfffffff00680cc6c",
+            "insn": "bl\t0xfffffff006819fb0"
+          }
+        ]
+      }
+    ],
+    "overlapping_nonstack_store_candidates_covering_0x25": {
+      "count": 55,
+      "sample": [
+        {
+          "addr": "0xfffffff00680f0f8",
+          "insn": "str\tw0, [x28, #0x24]",
+          "base": "x28",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006812f58",
+          "insn": "str\tx23, [x19, #0x20]",
+          "base": "x19",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006814598",
+          "insn": "str\tx22, [x20, #0x20]",
+          "base": "x20",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006817568",
+          "insn": "stp\txzr, xzr, [x24, #0x20]",
+          "base": "x24",
+          "offset": 32,
+          "width": 16
+        },
+        {
+          "addr": "0xfffffff0068181fc",
+          "insn": "str\tw9, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006818c6c",
+          "insn": "stur\tx8, [x2, #0x24]",
+          "base": "x2",
+          "offset": 36,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006819c6c",
+          "insn": "str\tx10, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006819ccc",
+          "insn": "strb\twzr, [x19, #0x25]",
+          "base": "x19",
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "addr": "0xfffffff00681d474",
+          "insn": "str\tx9, [x19, #0x20]",
+          "base": "x19",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00681d4f8",
+          "insn": "str\tx9, [x20, #0x20]",
+          "base": "x20",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00681da40",
+          "insn": "str\tw21, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00681e0c4",
+          "insn": "str\tw9, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00681e14c",
+          "insn": "str\tw8, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00681f15c",
+          "insn": "str\tw24, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00681f518",
+          "insn": "str\tw20, [x24, #0x24]",
+          "base": "x24",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006820818",
+          "insn": "str\tw8, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006826d94",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006826e84",
+          "insn": "str\txzr, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0068274c0",
+          "insn": "str\tw22, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0068277bc",
+          "insn": "str\tx0, [x21, #0x20]",
+          "base": "x21",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0068291bc",
+          "insn": "str\txzr, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006829270",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00682a264",
+          "insn": "str\tw22, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00682b054",
+          "insn": "str\tw8, [x9, #0x24]",
+          "base": "x9",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00682ef14",
+          "insn": "str\tw21, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006832448",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006836ec8",
+          "insn": "stp\tw8, wzr, [x27, #0x20]",
+          "base": "x27",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006836ed8",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006836f08",
+          "insn": "str\tw9, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006836f5c",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006836fb8",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006837014",
+          "insn": "stp\tw8, wzr, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006838268",
+          "insn": "str\tw9, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006838688",
+          "insn": "str\tx9, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006838698",
+          "insn": "str\tx9, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0068390b4",
+          "insn": "str\tw12, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00683ba3c",
+          "insn": "stp\txzr, xzr, [x19, #0x20]",
+          "base": "x19",
+          "offset": 32,
+          "width": 16
+        },
+        {
+          "addr": "0xfffffff00683cc9c",
+          "insn": "strb\tw8, [x20, #0x25]",
+          "base": "x20",
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "addr": "0xfffffff00683cfd4",
+          "insn": "str\tw20, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00683d6e4",
+          "insn": "stur\tx9, [x2, #0x24]",
+          "base": "x2",
+          "offset": 36,
+          "width": 8
+        }
+      ],
+      "note": "Candidate list only: these stores have non-stack base registers and immediate offset ranges covering +0x25; no alias/dataflow proof that they do or do not target the core object."
+    },
+    "unlinked_core25_ldrb_sites": {
+      "count": 5,
+      "sites": [
+        {
+          "addr": "0xfffffff00681a4ec",
+          "insn": "ldrb\tw9, [x19, #0x25]"
+        },
+        {
+          "addr": "0xfffffff006840908",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff006840964",
+          "insn": "ldrb\tw10, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff006840ddc",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff006840e08",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        }
+      ],
+      "note": "ldrb [reg,#0x25] sites not directly preceded by ldr [..,#0x2e58] in the local window; some are in functions called with core as argument (e.g. 0x681a4ec on iOS 11.0, called with core from 0x680db28)."
+    },
+    "summary": {
+      "core25_read_count": 5,
+      "word_count_read_sites": 3,
+      "conditional_f34_read_sites": 2,
+      "direct_nonzero_core25_writer_found": false,
+      "overlapping_nonstack_store_candidates_covering_0x25": 55,
+      "unlinked_ldrb_0x25_sites": 5,
+      "store_classifications": {
+        "constructor_zero_init": 1,
+        "unrelated_object_overwrite_heuristic_not_core (memset 0x34 + field copy; alias not proven)": 1
+      }
+    }
+  },
+  "ios11_4_1": {
+    "label": "iOS 11.4.1 15G77",
+    "n_insns": 64952,
+    "accesses_0x25": [
+      {
+        "addr": "0xfffffff0067938e0",
+        "insn": "ldrb\tw9, [x9, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006793968",
+        "insn": "ldrb\tw9, [x9, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006793a08",
+        "insn": "ldrb\tw8, [x0, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006793a28",
+        "insn": "ldrb\tw8, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff006793aa8",
+        "insn": "ldrb\tw8, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff00679ed48",
+        "insn": "strb\twzr, [x19, #0x25]",
+        "kind": "store"
+      },
+      {
+        "addr": "0xfffffff00679f568",
+        "insn": "ldrb\tw9, [x19, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff0067c1bc8",
+        "insn": "strb\tw8, [x20, #0x25]",
+        "kind": "store"
+      },
+      {
+        "addr": "0xfffffff0067c5864",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff0067c58c0",
+        "insn": "ldrb\tw10, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff0067c5d40",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      },
+      {
+        "addr": "0xfffffff0067c5d6c",
+        "insn": "ldrb\tw9, [x8, #0x25]",
+        "kind": "load"
+      }
+    ],
+    "core_pointer_loads_and_reads": [
+      {
+        "core_load_addr": "0xfffffff0067938dc",
+        "core_load_insn": "ldr\tx9, [x19, #0x2e58]",
+        "ldrb_addr": "0xfffffff0067938e0",
+        "ldrb_insn": "ldrb\tw9, [x9, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff0067938e0",
+            "insn": "ldrb\tw9, [x9, #0x25]"
+          },
+          {
+            "addr": "0xfffffff0067938e4",
+            "insn": "cmp\tw9, #0x0"
+          },
+          {
+            "addr": "0xfffffff0067938e8",
+            "insn": "orr\tw9, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff0067938ec",
+            "insn": "cinc\tw9, w9, ne"
+          },
+          {
+            "addr": "0xfffffff0067938f0",
+            "insn": "ldr\tw10, [x19, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff0067938f4",
+            "insn": "and\tw11, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff0067938f8",
+            "insn": "bfi\tw11, w10, #4, #28"
+          },
+          {
+            "addr": "0xfffffff0067938fc",
+            "insn": "add\tw10, w11, w20"
+          },
+          {
+            "addr": "0xfffffff006793900",
+            "insn": "ldr\tx11, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff006793904",
+            "insn": "str\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff006793908",
+            "insn": "ldr\tx11, [sp, #0x30]"
+          },
+          {
+            "addr": "0xfffffff00679390c",
+            "insn": "strh\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff006793910",
+            "insn": "ldrb\tw10, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff006793914",
+            "insn": "and\tw10, w10, #0x80"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff006793964",
+        "core_load_insn": "ldr\tx9, [x19, #0x2e58]",
+        "ldrb_addr": "0xfffffff006793968",
+        "ldrb_insn": "ldrb\tw9, [x9, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff006793968",
+            "insn": "ldrb\tw9, [x9, #0x25]"
+          },
+          {
+            "addr": "0xfffffff00679396c",
+            "insn": "cmp\tw9, #0x0"
+          },
+          {
+            "addr": "0xfffffff006793970",
+            "insn": "orr\tw9, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff006793974",
+            "insn": "cinc\tw9, w9, ne"
+          },
+          {
+            "addr": "0xfffffff006793978",
+            "insn": "ldr\tw10, [x19, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff00679397c",
+            "insn": "and\tw11, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff006793980",
+            "insn": "bfi\tw11, w10, #4, #28"
+          },
+          {
+            "addr": "0xfffffff006793984",
+            "insn": "add\tw10, w11, w20"
+          },
+          {
+            "addr": "0xfffffff006793988",
+            "insn": "ldr\tx11, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff00679398c",
+            "insn": "str\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff006793990",
+            "insn": "ldr\tx11, [sp, #0x30]"
+          },
+          {
+            "addr": "0xfffffff006793994",
+            "insn": "strh\tw10, [x11]"
+          },
+          {
+            "addr": "0xfffffff006793998",
+            "insn": "ldrb\tw10, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff00679399c",
+            "insn": "and\tw10, w10, #0x80"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff006793a04",
+        "core_load_insn": "ldr\tx0, [x19, #0x2e58]",
+        "ldrb_addr": "0xfffffff006793a08",
+        "ldrb_insn": "ldrb\tw8, [x0, #0x25]",
+        "subtype": "conditional_f34_w6_write (subcmd+0x34 -> sp+0xc0)",
+        "window": [
+          {
+            "addr": "0xfffffff006793a08",
+            "insn": "ldrb\tw8, [x0, #0x25]"
+          },
+          {
+            "addr": "0xfffffff006793a0c",
+            "insn": "cbz\tw8, 0xfffffff006793b54"
+          },
+          {
+            "addr": "0xfffffff006793a10",
+            "insn": "ldr\tw8, [x23, #0x34]"
+          },
+          {
+            "addr": "0xfffffff006793a14",
+            "insn": "str\tw8, [sp, #0xc0]"
+          },
+          {
+            "addr": "0xfffffff006793a18",
+            "insn": "b\t0xfffffff006793b54"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff006793a24",
+        "core_load_insn": "ldr\tx8, [x19, #0x2e58]",
+        "ldrb_addr": "0xfffffff006793a28",
+        "ldrb_insn": "ldrb\tw8, [x8, #0x25]",
+        "subtype": "message_word_count (6 + (core25 != 0))",
+        "window": [
+          {
+            "addr": "0xfffffff006793a28",
+            "insn": "ldrb\tw8, [x8, #0x25]"
+          },
+          {
+            "addr": "0xfffffff006793a2c",
+            "insn": "cmp\tw8, #0x0"
+          },
+          {
+            "addr": "0xfffffff006793a30",
+            "insn": "orr\tw8, wzr, #0x6"
+          },
+          {
+            "addr": "0xfffffff006793a34",
+            "insn": "cinc\tw8, w8, ne"
+          },
+          {
+            "addr": "0xfffffff006793a38",
+            "insn": "ldr\tw9, [x19, #0x237c]"
+          },
+          {
+            "addr": "0xfffffff006793a3c",
+            "insn": "and\tw10, w24, #0xe"
+          },
+          {
+            "addr": "0xfffffff006793a40",
+            "insn": "bfi\tw10, w9, #4, #28"
+          },
+          {
+            "addr": "0xfffffff006793a44",
+            "insn": "add\tw9, w10, w20"
+          },
+          {
+            "addr": "0xfffffff006793a48",
+            "insn": "ldr\tx10, [sp, #0x38]"
+          },
+          {
+            "addr": "0xfffffff006793a4c",
+            "insn": "str\tw9, [x10]"
+          },
+          {
+            "addr": "0xfffffff006793a50",
+            "insn": "ldr\tx10, [sp, #0x30]"
+          },
+          {
+            "addr": "0xfffffff006793a54",
+            "insn": "strh\tw9, [x10]"
+          },
+          {
+            "addr": "0xfffffff006793a58",
+            "insn": "ldrb\tw9, [sp, #0xa8]"
+          },
+          {
+            "addr": "0xfffffff006793a5c",
+            "insn": "and\tw9, w9, #0x80"
+          }
+        ]
+      },
+      {
+        "core_load_addr": "0xfffffff006793aa4",
+        "core_load_insn": "ldr\tx8, [x19, #0x2e58]",
+        "ldrb_addr": "0xfffffff006793aa8",
+        "ldrb_insn": "ldrb\tw8, [x8, #0x25]",
+        "subtype": "conditional_f34_w6_write (subcmd+0x34 -> sp+0xc0)",
+        "window": [
+          {
+            "addr": "0xfffffff006793aa8",
+            "insn": "ldrb\tw8, [x8, #0x25]"
+          },
+          {
+            "addr": "0xfffffff006793aac",
+            "insn": "cbz\tw8, 0xfffffff006793ab8"
+          },
+          {
+            "addr": "0xfffffff006793ab0",
+            "insn": "ldr\tw8, [x23, #0x34]"
+          },
+          {
+            "addr": "0xfffffff006793ab4",
+            "insn": "str\tw8, [sp, #0xc0]"
+          },
+          {
+            "addr": "0xfffffff006793ab8",
+            "insn": "mov\tx28, x27"
+          },
+          {
+            "addr": "0xfffffff006793abc",
+            "insn": "ldr\tw8, [x19, #0x2390]"
+          },
+          {
+            "addr": "0xfffffff006793ac0",
+            "insn": "cbz\tw8, 0xfffffff006793ae8"
+          },
+          {
+            "addr": "0xfffffff006793ac4",
+            "insn": "adrp\tx8, 3991 ; 0xfffffff00772a000"
+          },
+          {
+            "addr": "0xfffffff006793ac8",
+            "insn": "ldr\tx8, [x8, #0xa98]"
+          },
+          {
+            "addr": "0xfffffff006793acc",
+            "insn": "adrp\tx9, 3988 ; 0xfffffff007727000"
+          },
+          {
+            "addr": "0xfffffff006793ad0",
+            "insn": "ldrb\tw9, [x9, #0xd80]"
+          },
+          {
+            "addr": "0xfffffff006793ad4",
+            "insn": "cmp\tw9, #0x2"
+          },
+          {
+            "addr": "0xfffffff006793ad8",
+            "insn": "orr\tw9, wzr, #0xf00"
+          },
+          {
+            "addr": "0xfffffff006793adc",
+            "insn": "orr\tw10, wzr, #0xf0000"
+          }
+        ]
+      }
+    ],
+    "stores_to_0x25": [
+      {
+        "addr": "0xfffffff00679ed48",
+        "insn": "strb\twzr, [x19, #0x25]",
+        "classification": "constructor_zero_init",
+        "context": [
+          {
+            "addr": "0xfffffff00679ed18",
+            "insn": "add\tx8, x8, #0x10"
+          },
+          {
+            "addr": "0xfffffff00679ed1c",
+            "insn": "str\tx8, [x19]"
+          },
+          {
+            "addr": "0xfffffff00679ed20",
+            "insn": "strb\twzr, [x19, #0xb8]"
+          },
+          {
+            "addr": "0xfffffff00679ed24",
+            "insn": "str\txzr, [x19, #0x28]"
+          },
+          {
+            "addr": "0xfffffff00679ed28",
+            "insn": "strb\twzr, [x19, #0x75]"
+          },
+          {
+            "addr": "0xfffffff00679ed2c",
+            "insn": "adrp\tx8, -2722 ; 0xfffffff005cfc000"
+          },
+          {
+            "addr": "0xfffffff00679ed30",
+            "insn": "ldr\td0, [x8, #0x6c0]"
+          },
+          {
+            "addr": "0xfffffff00679ed34",
+            "insn": "str\td0, [x19, #0x88]"
+          },
+          {
+            "addr": "0xfffffff00679ed38",
+            "insn": "movi\td0, #0000000000000000"
+          },
+          {
+            "addr": "0xfffffff00679ed3c",
+            "insn": "adrp\tx8, -2722 ; 0xfffffff005cfc000"
+          },
+          {
+            "addr": "0xfffffff00679ed40",
+            "insn": "ldr\td1, [x8, #0x6c8]"
+          },
+          {
+            "addr": "0xfffffff00679ed44",
+            "insn": "stp\td0, d1, [x19, #0x78]"
+          }
+        ]
+      },
+      {
+        "addr": "0xfffffff0067c1bc8",
+        "insn": "strb\tw8, [x20, #0x25]",
+        "classification": "unrelated_object_overwrite_heuristic_not_core (memset 0x34 + field copy; alias not proven)",
+        "context": [
+          {
+            "addr": "0xfffffff0067c1b98",
+            "insn": "strb\tw8, [x20, #0x1e]"
+          },
+          {
+            "addr": "0xfffffff0067c1b9c",
+            "insn": "ldrb\tw8, [x19, #0xde]"
+          },
+          {
+            "addr": "0xfffffff0067c1ba0",
+            "insn": "strb\tw8, [x20, #0x20]"
+          },
+          {
+            "addr": "0xfffffff0067c1ba4",
+            "insn": "ldrb\tw8, [x19, #0xdf]"
+          },
+          {
+            "addr": "0xfffffff0067c1ba8",
+            "insn": "strb\tw8, [x20, #0x21]"
+          },
+          {
+            "addr": "0xfffffff0067c1bac",
+            "insn": "ldrb\tw8, [x19, #0xd0]"
+          },
+          {
+            "addr": "0xfffffff0067c1bb0",
+            "insn": "strb\tw8, [x20, #0x1f]"
+          },
+          {
+            "addr": "0xfffffff0067c1bb4",
+            "insn": "ldrh\tw8, [x19, #0xba]"
+          },
+          {
+            "addr": "0xfffffff0067c1bb8",
+            "insn": "strh\tw8, [x20, #0x22]"
+          },
+          {
+            "addr": "0xfffffff0067c1bbc",
+            "insn": "ldrb\tw8, [x19, #0xbc]"
+          },
+          {
+            "addr": "0xfffffff0067c1bc0",
+            "insn": "strb\tw8, [x20, #0x24]"
+          },
+          {
+            "addr": "0xfffffff0067c1bc4",
+            "insn": "ldrb\tw8, [x19, #0xd9]"
+          }
+        ]
+      }
+    ],
+    "core_allocation_sites": [
+      {
+        "str_addr": "0xfffffff006791c6c",
+        "str_insn": "str\tx0, [x19, #0x2e58]",
+        "constructor_call": "0xfffffff00679f02c",
+        "preceding": [
+          {
+            "addr": "0xfffffff006791c60",
+            "insn": "bl\t0xfffffff0067d0ce4"
+          },
+          {
+            "addr": "0xfffffff006791c64",
+            "insn": "mov\tx1, x19"
+          },
+          {
+            "addr": "0xfffffff006791c68",
+            "insn": "bl\t0xfffffff00679f02c"
+          }
+        ]
+      }
+    ],
+    "overlapping_nonstack_store_candidates_covering_0x25": {
+      "count": 52,
+      "sample": [
+        {
+          "addr": "0xfffffff006794110",
+          "insn": "str\tw0, [x28, #0x24]",
+          "base": "x28",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff006797edc",
+          "insn": "str\tx23, [x19, #0x20]",
+          "base": "x19",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff006799510",
+          "insn": "str\tx22, [x20, #0x20]",
+          "base": "x20",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00679c6ac",
+          "insn": "stp\txzr, xzr, [x24, #0x20]",
+          "base": "x24",
+          "offset": 32,
+          "width": 16
+        },
+        {
+          "addr": "0xfffffff00679d288",
+          "insn": "str\tw9, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff00679dd08",
+          "insn": "stur\tx8, [x2, #0x24]",
+          "base": "x2",
+          "offset": 36,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00679ece8",
+          "insn": "str\tx10, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff00679ed48",
+          "insn": "strb\twzr, [x19, #0x25]",
+          "base": "x19",
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "addr": "0xfffffff0067a24d0",
+          "insn": "str\tx9, [x19, #0x20]",
+          "base": "x19",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067a2554",
+          "insn": "str\tx9, [x20, #0x20]",
+          "base": "x20",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067a2aa0",
+          "insn": "str\tw21, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067a3104",
+          "insn": "str\tw9, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067a318c",
+          "insn": "str\tw8, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067a41a0",
+          "insn": "str\tw24, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067a4554",
+          "insn": "str\tw21, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067a5858",
+          "insn": "str\tw8, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067abca4",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067abd94",
+          "insn": "str\txzr, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067ac3c8",
+          "insn": "str\tw22, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067ac6c0",
+          "insn": "str\tx0, [x21, #0x20]",
+          "base": "x21",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067ae0f8",
+          "insn": "str\txzr, [x9, #0x20]",
+          "base": "x9",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067ae1ac",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067af168",
+          "insn": "str\tw22, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067aff58",
+          "insn": "str\tw8, [x9, #0x24]",
+          "base": "x9",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067b3d9c",
+          "insn": "str\tw21, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067b7224",
+          "insn": "str\txzr, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067bbdd0",
+          "insn": "stp\tw8, wzr, [x27, #0x20]",
+          "base": "x27",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067bbde0",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067bbe10",
+          "insn": "str\tw9, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067bbe64",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067bbec0",
+          "insn": "str\tw8, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067bbf1c",
+          "insn": "stp\tw8, wzr, [x27, #0x24]",
+          "base": "x27",
+          "offset": 36,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067bd174",
+          "insn": "str\tw9, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067bd594",
+          "insn": "str\tx9, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067bd5a4",
+          "insn": "str\tx9, [x8, #0x20]",
+          "base": "x8",
+          "offset": 32,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067bdfc0",
+          "insn": "str\tw12, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067c1bc8",
+          "insn": "strb\tw8, [x20, #0x25]",
+          "base": "x20",
+          "offset": 37,
+          "width": 1
+        },
+        {
+          "addr": "0xfffffff0067c1ef8",
+          "insn": "str\tw20, [x19, #0x24]",
+          "base": "x19",
+          "offset": 36,
+          "width": 4
+        },
+        {
+          "addr": "0xfffffff0067c2608",
+          "insn": "stur\tx9, [x2, #0x24]",
+          "base": "x2",
+          "offset": 36,
+          "width": 8
+        },
+        {
+          "addr": "0xfffffff0067c3550",
+          "insn": "str\tw2, [x20, #0x24]",
+          "base": "x20",
+          "offset": 36,
+          "width": 4
+        }
+      ],
+      "note": "Candidate list only: these stores have non-stack base registers and immediate offset ranges covering +0x25; no alias/dataflow proof that they do or do not target the core object."
+    },
+    "unlinked_core25_ldrb_sites": {
+      "count": 5,
+      "sites": [
+        {
+          "addr": "0xfffffff00679f568",
+          "insn": "ldrb\tw9, [x19, #0x25]"
+        },
+        {
+          "addr": "0xfffffff0067c5864",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff0067c58c0",
+          "insn": "ldrb\tw10, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff0067c5d40",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        },
+        {
+          "addr": "0xfffffff0067c5d6c",
+          "insn": "ldrb\tw9, [x8, #0x25]"
+        }
+      ],
+      "note": "ldrb [reg,#0x25] sites not directly preceded by ldr [..,#0x2e58] in the local window; some are in functions called with core as argument (e.g. 0x681a4ec on iOS 11.0, called with core from 0x680db28)."
+    },
+    "summary": {
+      "core25_read_count": 5,
+      "word_count_read_sites": 3,
+      "conditional_f34_read_sites": 2,
+      "direct_nonzero_core25_writer_found": false,
+      "overlapping_nonstack_store_candidates_covering_0x25": 52,
+      "unlinked_ldrb_0x25_sites": 5,
+      "store_classifications": {
+        "constructor_zero_init": 1,
+        "unrelated_object_overwrite_heuristic_not_core (memset 0x34 + field copy; alias not proven)": 1
+      }
+    }
+  },
+  "checks": {
+    "word_count_read_sites_exact3_both": true,
+    "conditional_f34_read_sites_exact2_both": true,
+    "no_direct_immediate_offset_nonzero_core25_writer_found_both": true,
+    "whole_program_no_writer_proof": false
+  },
+  "conclusion": "In both iOS 11.0 and 11.4.1 AppleD5500, the message packer reads [core+0x25] where core = [this+0x2e58]. The packer computes word count as 6 + (core25 != 0) and conditionally writes [subcmd+0x34] (x23 object validated at 0x680e844, 0x680e9f0 etc.; termed subcmd in P1.2) to the 7th-word/f34 slot at [sp+0xc0]. In the direct immediate-offset #0x25 store scan, both bodies show only the core constructor zero-init and one unrelated task-copy object store; no direct nonzero store to core+0x25 was found. However, this is NOT a whole-program alias/dataflow proof: there are overlapping-width non-stack store candidates whose immediate range covers +0x25 (iOS 11.0=55, iOS 11.4.1=52), and additional ldrb [reg,#0x25] reads in functions reached with core as an argument (e.g. 0x681a4ec in a function called with core from 0x680db28). Therefore static evidence suggests the 6-word path is default/zero-initialized but does not prove the 7-word branch is dead at runtime; core+0x25 runtime value and firmware acceptance require independent-device KG2. This does not cover iOS 10.3.3.",
+  "remaining_caveats": [
+    "Direct immediate-offset #0x25 store scan does not cover overlapping-width stores, base aliases, indirect/out-of-line writes, or external runtime changes; candidate lists are recorded in each stream for transparency.",
+    "Cross-function core+0x25 reads exist (e.g. 0x681a4ec on iOS 11.0 called with core at 0x680db28); this tool only classifies the message-packer read sites linked by a local ldr [x,#0x2e58] pattern.",
+    "The 7-word branch is not proven dead; core+0x25 runtime value (0 or nonzero) and firmware acceptance require independent-device KG2 observation.",
+    "iOS 10.3.3 AppleD5500 135.4.0 has a different core/message layout and is NOT covered by this trace."
+  ]
+}
